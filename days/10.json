@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-lincoln",
+    "title": "Цент Линкольна с пшеничными колосьями",
+    "country": "США",
+    "period": "1909–1958",
+    "material": "Бронза; в 1943 году — оцинкованная сталь",
+    "story": "К столетию рождения Авраама Линкольна американский цент получил портрет реального президента. Виктор Дэвид Бреннер окружил номинал на обороте двумя колосьями — символом достатка.",
+    "facts": [
+      "Портрет появился в 1909 году.",
+      "В 1959 году колосья заменили мемориалом Линкольна."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Lincoln_cent",
+    "images": [
+      {
+        "url": "assets/am-lincoln-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1909-S_VDB_Lincoln_cent_obverse.jpg",
+        "author": "Coin: Victor David Brenner, Image by Lost Dutchman Rare Coins",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-lincoln-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Wheatback2014.png",
+        "author": "User:636Buster",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-sovereign",
+    "title": "Золотой соверен",
+    "country": "Великобритания",
+    "period": "1963",
+    "material": "Золото 917-й пробы",
+    "story": "Современный соверен возродили в 1817 году. Изображение святого Георгия, поражающего дракона, созданное Бенедетто Пиструччи, стало одним из самых узнаваемых сюжетов золотой чеканки Европы.",
+    "facts": [
+      "Номинально равен одному фунту стерлингов.",
+      "Масса стандартного соверена — около 7,99 г."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sovereign_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-sovereign-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1963_Gold_Sovereign_%E2%80%93_Elizabeth_II_Obverse.png",
+        "author": "Royal Mint & Mary Gillick",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-sovereign-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1963_Gold_Sovereign_%E2%80%93_St._George_Reverse.png",
+        "author": "Royal Mint & Benedetto Pistrucci",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-169353",
+    "title": "Золотая монета Васудевы II",
+    "country": "Индия",
+    "period": "III век н. э.",
+    "material": "Золото",
+    "story": "Поздняя кушанская монета продолжает традиции более ранних царей. Даже после изменения границ узнаваемые денежные образы жили дальше.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 2011.212."
+    ],
+    "source": "https://clevelandart.org/art/2011.212",
+    "images": [
+      {
+        "url": "assets/world-cma-169353-0.jpg",
+        "source": "https://clevelandart.org/art/2011.212",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-169353-1.jpg",
+        "source": "https://clevelandart.org/art/2011.212",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

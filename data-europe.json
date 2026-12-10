@@ -1,0 +1,794 @@
+[
+  {
+    "id": "eu-florin",
+    "title": "Флорин Елизаветы II",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Медно-никелевый сплав",
+    "story": "Флорин появился в 1849 году как первый осторожный шаг к десятичной системе: он стоил одну десятую фунта. После реформы 1971 года старые флорины продолжали ходить как монеты в десять пенсов.",
+    "facts": [
+      "2 шиллинга = 24 старых пенса.",
+      "На реверсе — национальные растения королевства."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Florin_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-florin-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-florin-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-halfcrown",
+    "title": "Полукрона",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Медно-никелевый сплав",
+    "story": "Полукрона была крупной повседневной монетой старой британской системы. Её стоимость — два шиллинга и шесть пенсов — хорошо показывает, насколько непривычным был счёт до десятичной реформы.",
+    "facts": [
+      "Равнялась одной восьмой фунта.",
+      "Последний регулярный выпуск состоялся в 1967 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Half_crown_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-halfcrown-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-halfcrown-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-farthing",
+    "title": "Фартинг Георга V",
+    "country": "Великобритания",
+    "period": "1919",
+    "material": "Бронза",
+    "story": "Фартинг составлял четверть пенни: мелочь для самых небольших покупок. На выпуске 1919 года ещё изображена Британия; позднее её сменил крошечный крапивник.",
+    "facts": [
+      "В фунте было 960 фартингов.",
+      "Фартинги перестали быть законным платёжным средством в 1961 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Farthing_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-farthing-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1919farthingobv.jpg",
+        "author": "John Alan Elson for image, Bernard Mackennal for coin",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-farthing-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1919farthingrev.jpg",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-penny",
+    "title": "Бронзовый пенни",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Бронза",
+    "story": "Большой бронзовый пенни принадлежит миру фунтов, шиллингов и пенсов. Британия на обороте связывала современную монету с античным образом острова.",
+    "facts": [
+      "До реформы фунт делился на 240 пенсов.",
+      "Десятичный переход произошёл 15 февраля 1971 года."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penny_%28British_pre-decimal_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-penny-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-penny-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-sixpence",
+    "title": "Шестипенсовик",
+    "country": "Великобритания",
+    "period": "1962",
+    "material": "Медно-никелевый сплав",
+    "story": "Шестипенсовик часто сохраняли как талисман на удачу и клали невесте в туфлю. После десятичной реформы он некоторое время оставался в обращении как два с половиной новых пенса.",
+    "facts": [
+      "Половина шиллинга.",
+      "Окончательно изъят из обращения в 1980 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sixpence_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-sixpence-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-sixpence-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-threepence",
+    "title": "Двенадцатигранные три пенса",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Никелевая латунь",
+    "story": "Угловатый трёхпенсовик было легко узнать на ощупь. Его латунная версия появилась в эпоху Георга VI, а решётка на реверсе выпусков Елизаветы II напоминает о королевской символике.",
+    "facts": [
+      "Монета имеет 12 граней.",
+      "Три старых пенса составляли четверть шиллинга."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Threepence_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-threepence-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_threepence_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-threepence-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_threepence_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-crown",
+    "title": "Коронационная крона",
+    "country": "Великобритания",
+    "period": "1953",
+    "material": "Медно-никелевый сплав",
+    "story": "Крупная крона 1953 года выпущена к коронации Елизаветы II. Конный портрет королевы продолжает традицию торжественных изображений монарха на британских монетах.",
+    "facts": [
+      "Номинал — пять шиллингов.",
+      "Кроны XX века часто выпускались в памятных целях."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Crown_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-crown-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Crown_1953_obverse.jpg",
+        "author": "Welkinridge",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-crown-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Crown_1953_reverse.jpg",
+        "author": "Welkinridge",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-sovereign",
+    "title": "Золотой соверен",
+    "country": "Великобритания",
+    "period": "1963",
+    "material": "Золото 917-й пробы",
+    "story": "Современный соверен возродили в 1817 году. Изображение святого Георгия, поражающего дракона, созданное Бенедетто Пиструччи, стало одним из самых узнаваемых сюжетов золотой чеканки Европы.",
+    "facts": [
+      "Номинально равен одному фунту стерлингов.",
+      "Масса стандартного соверена — около 7,99 г."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sovereign_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-sovereign-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1963_Gold_Sovereign_%E2%80%93_Elizabeth_II_Obverse.png",
+        "author": "Royal Mint & Mary Gillick",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-sovereign-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1963_Gold_Sovereign_%E2%80%93_St._George_Reverse.png",
+        "author": "Royal Mint & Benedetto Pistrucci",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-franc",
+    "title": "Франк «Сеятельница»",
+    "country": "Франция",
+    "period": "1899",
+    "material": "Серебро 835-й пробы",
+    "story": "Сеятельница Оскара Роти олицетворяет республику, сеющую идеи будущего. На серебряном франке 1899 года её силуэт стал символом Третьей республики. Позднее этот мотив вернулся на французские монеты XX века.",
+    "facts": [
+      "Новый франк 1960 года равнялся 100 старым.",
+      "Образ Сеятельницы позднее появился и на французских евро."
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_franc",
+    "images": [
+      {
+        "url": "assets/eu-franc-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_avers.png",
+        "author": "Original upload : Lyhana8",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-franc-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_revers.png",
+        "author": "Original upload : Lyhana8",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-napoleon",
+    "title": "20 франков Наполеона",
+    "country": "Франция",
+    "period": "XI год республики (1802–1803)",
+    "material": "Золото 900-й пробы",
+    "story": "Золотые двадцать франков называют «наполеоном». Первые выпуски относятся к консульству Бонапарта: республиканский календарь ещё действовал, хотя власть уже сосредоточилась в его руках.",
+    "facts": [
+      "Стандартная масса — около 6,45 г.",
+      "Французский золотой стандарт повлиял на Латинский монетный союз."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Napol%C3%A9on_%28coin%29",
+    "images": [
+      {
+        "url": "assets/eu-napoleon-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:An_XI_Obv.JPG",
+        "author": "Luger229 (talk) (Uploads)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-napoleon-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:An_XI_Rev.JPG",
+        "author": "Luger229 (talk) (Uploads)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-vreneli",
+    "title": "20 франков «Вренели»",
+    "country": "Швейцария",
+    "period": "1897–1949, тип",
+    "material": "Золото 900-й пробы",
+    "story": "Женский портрет на фоне Альп сделал швейцарский золотой двадцатифранковик любимцем коллекционеров. Народное прозвище «Вренели» — уменьшительная форма женского имени, а не официальный номинал.",
+    "facts": [
+      "Стандартная масса — около 6,45 г.",
+      "На реверсе изображён швейцарский щит."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vreneli",
+    "images": [
+      {
+        "url": "assets/eu-vreneli-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20_Schweizer_Franken_Goldvreneli.png",
+        "author": "CoinInvest GmbH",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-vreneli-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20_Schweizer_Franken_Goldvrenzeli_Wertseite.png",
+        "author": "StoneX Bullion GmbH",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-norway",
+    "title": "Одна крона Хокона VII",
+    "country": "Норвегия",
+    "period": "1940",
+    "material": "Медно-никелевый сплав",
+    "story": "Монограмма H7 принадлежит Хокону VII, первому королю независимой Норвегии после разрыва унии со Швецией в 1905 году. Дата 1940 напоминает о начале немецкой оккупации страны.",
+    "facts": [
+      "Крона введена в 1875 году.",
+      "Одна крона делится на 100 эре."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Norwegian_krone",
+    "images": [
+      {
+        "url": "assets/eu-norway-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Norway_1_Krone_1940_obverse_H7_monogram.jpg",
+        "author": "$1LENCE D00600D",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-norway-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Norway_1_Krone_1940_reverse.jpg",
+        "author": "$1LENCE D00600D",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-sweden",
+    "title": "Одна шведская крона",
+    "country": "Швеция",
+    "period": "1973",
+    "material": "Медно-никелевый сплав",
+    "story": "Шведская крона возникла при создании Скандинавского монетного союза. Союз давно распался, но название денежной единицы сохранилось в нескольких северных странах.",
+    "facts": [
+      "Введена в 1873 году.",
+      "Крона делится на 100 эре."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Swedish_krona",
+    "images": [
+      {
+        "url": "assets/eu-sweden-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Swedish_Krona_(obverse).jpg",
+        "author": "Cookieman1.1.1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-sweden-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Swedish_Krona_(reverse).jpg",
+        "author": "Cookieman1.1.1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-finland",
+    "title": "10 марок",
+    "country": "Финляндия",
+    "period": "1930",
+    "material": "Алюминиевая бронза",
+    "story": "Марка была введена в Финляндии ещё в 1860 году, во времена Великого княжества. Монета 1930 года уже принадлежит независимой республике и её собственной денежной системе.",
+    "facts": [
+      "Марка делилась на 100 пенни.",
+      "Финляндия перешла на наличные евро в 2002 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
+    "images": [
+      {
+        "url": "assets/eu-finland-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10markkaa1930o.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-finland-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10markkaa1930.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-portugal",
+    "title": "Один эскудо",
+    "country": "Португалия",
+    "period": "1993",
+    "material": "Никелевая латунь",
+    "story": "Эскудо сменил реал после установления Португальской республики. Название означает «щит» и связано с геральдической традицией на европейских деньгах.",
+    "facts": [
+      "Введён в 1911 году.",
+      "Один эскудо делился на 100 сентаво."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Portuguese_escudo",
+    "images": [
+      {
+        "url": "assets/eu-portugal-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo_2.JPG",
+        "author": "Numizmat 675",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-portugal-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo.JPG",
+        "author": "Numizmat 675",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-finland5",
+    "title": "Пять марок",
+    "country": "Финляндия",
+    "period": "1936",
+    "material": "Алюминиевая бронза",
+    "story": "Финская марка возникла в 1860 году, а после независимости стала валютой республики. Пятимарковая монета 1936 года представляет денежное обращение межвоенной Северной Европы.",
+    "facts": [
+      "Марка делилась на 100 пенни.",
+      "Национальная валюта уступила место наличным евро в 2002 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
+    "images": [
+      {
+        "url": "assets/eu-finland5-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5markkaa1936o.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-finland5-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5_Markkaa_1936.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-theresa",
+    "title": "Талер Марии Терезии",
+    "country": "Австрия",
+    "period": "1780, дата типа",
+    "material": "Серебро 833-й пробы",
+    "story": "Этот торговый талер пережил свою императрицу на столетия. После смерти Марии Терезии его продолжали чеканить с датой 1780; он пользовался доверием далеко за пределами Европы.",
+    "facts": [
+      "Стандартная масса — около 28,07 г.",
+      "Дата 1780 не доказывает, что экземпляр отчеканен именно в этом году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Maria_Theresa_thaler",
+    "images": [
+      {
+        "url": "assets/eu-theresa-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tallero_di_Maria_Teresa.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 468,
+          "box": [
+            0,
+            0,
+            480,
+            468
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-theresa-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tallero_di_Maria_Teresa.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 468,
+          "box": [
+            480,
+            0,
+            960,
+            468
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-denarius",
+    "title": "Денарий Марка Сергия Сила",
+    "country": "Римская республика",
+    "period": "116–115 годы до н. э.",
+    "material": "Серебро",
+    "story": "Римский денежный магистрат Марк Сергий Сил поместил на монету память о воинской доблести своего рода. Республиканские денарии ещё до императорских портретов служили средством семейной и политической репрезентации.",
+    "facts": [
+      "Серебряный денарий введён около 211 года до н. э.",
+      "Сюжеты республиканских монет часто прославляли предков магистрата."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Denarius",
+    "images": [
+      {
+        "url": "assets/eu-denarius-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sergia_1_54083.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 470,
+          "box": [
+            0,
+            0,
+            480,
+            470
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-denarius-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sergia_1_54083.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 470,
+          "box": [
+            480,
+            0,
+            960,
+            470
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-sestertius",
+    "title": "Сестерций Адриана",
+    "country": "Римская империя",
+    "period": "117–138 годы н. э.",
+    "material": "Орихалк (латунь)",
+    "story": "Крупный сестерций давал мастерам место для подробных портретов и сюжетов. При Адриане, много путешествовавшем по империи, монетные изображения рассказывали о власти и римском мире.",
+    "facts": [
+      "В имперской системе четыре сестерция равнялись денарию.",
+      "Орихалк имел золотистый оттенок."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sestertius",
+    "images": [
+      {
+        "url": "assets/eu-sestertius-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hadrian_Sestertius.jpg",
+        "author": "Автор указан на странице файла",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 377,
+          "sourceHeight": 178,
+          "box": [
+            0,
+            0,
+            188,
+            178
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-sestertius-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hadrian_Sestertius.jpg",
+        "author": "Автор указан на странице файла",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 377,
+          "sourceHeight": 178,
+          "box": [
+            188,
+            0,
+            377,
+            178
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-ducat",
+    "title": "Венецианский дукат",
+    "country": "Венецианская республика",
+    "period": "Около 1400 года",
+    "material": "Золото",
+    "story": "Золотой дукат Венеции стал международной торговой монетой благодаря устойчивому весу и высокой пробе. На традиционном изображении святой Марк вручает знамя коленопреклонённому дожу.",
+    "facts": [
+      "Золотой дукат введён в Венеции в 1284 году.",
+      "Позднее венецианский тип стал известен как цехин."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ducat",
+    "images": [
+      {
+        "url": "assets/eu-ducat-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_Ducato_1400.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 460,
+          "box": [
+            0,
+            0,
+            480,
+            460
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-ducat-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_Ducato_1400.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 460,
+          "box": [
+            480,
+            0,
+            960,
+            460
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-thaler",
+    "title": "Талер Леопольда V",
+    "country": "Австрия, Тироль",
+    "period": "1621",
+    "material": "Серебро",
+    "story": "Талер — крупная серебряная монета, ставшая символом европейской торговли раннего Нового времени. Выпуск Леопольда V представляет тирольскую ветвь габсбургской денежной истории.",
+    "facts": [
+      "Название происходит от иоахимсталера.",
+      "От слова «талер» произошло название «доллар»."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thaler",
+    "images": [
+      {
+        "url": "assets/eu-thaler-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_thaler_Leopold_V_of_Austria_-_1621.png",
+        "author": "Windrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 478,
+          "box": [
+            0,
+            0,
+            480,
+            478
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-thaler-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_thaler_Leopold_V_of_Austria_-_1621.png",
+        "author": "Windrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 478,
+          "box": [
+            480,
+            0,
+            960,
+            478
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eu-groszy",
+    "title": "10 грошей",
+    "country": "Польша",
+    "period": "1923",
+    "material": "Никель",
+    "story": "Десять грошей 1923 года относятся к восстановлению национальной денежной системы Польши после независимости. Орёл обозначает республику, а на обороте номинал окружён растительным орнаментом.",
+    "facts": [
+      "Один злотый делится на 100 грошей.",
+      "Современная деноминация злотого проведена в 1995 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polish_z%C5%82oty",
+    "images": [
+      {
+        "url": "assets/eu-groszy-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_groszy_back.jpg",
+        "author": "http://cenum.pl/katalog/Polska/II_RP/Obiegowe/",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-groszy-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_groszy_front.jpg",
+        "author": "http://cenum.pl/katalog/Polska/II_RP/Obiegowe/",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  }
+]

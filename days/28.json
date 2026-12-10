@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-can-silver-nickel",
+    "title": "Серебряные пять центов Виктории",
+    "country": "Канада",
+    "period": "1893",
+    "material": "Серебро 925",
+    "story": "До появления крупного никелевого пятицентовика канадские пять центов были маленькой серебряной монетой. Такие монеты прозвали «рыбьей чешуёй» за размер и тонкость.",
+    "facts": [
+      "На аверсе — королева Виктория.",
+      "Никелевую версию номинала ввели в 1922 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nickel_(Canadian_coin)",
+    "images": [
+      {
+        "url": "assets/am-can-silver-nickel-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_QUEEN_VICTORIA_1893_SILVER_5_CENT_COIN_a_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-can-silver-nickel-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_QUEEN_VICTORIA_1893_SILVER_5_CENTS_COIN_b_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-penny",
+    "title": "Бронзовый пенни",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Бронза",
+    "story": "Большой бронзовый пенни принадлежит миру фунтов, шиллингов и пенсов. Британия на обороте связывала современную монету с античным образом острова.",
+    "facts": [
+      "До реформы фунт делился на 240 пенсов.",
+      "Десятичный переход произошёл 15 февраля 1971 года."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penny_%28British_pre-decimal_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-penny-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-penny-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "jp-500-yen",
+    "title": "500 иен: павловния",
+    "country": "Япония",
+    "period": "Тип с 2021 года",
+    "material": "Многослойный биметаллический сплав",
+    "story": "Павловния украшает монету большого номинала. Два оттенка металла и сложная структура — не только украшение, но и защита от подделок.",
+    "facts": [
+      "Новый биметаллический тип выпущен в 2021 году.",
+      "Предыдущие типы имели другой состав металла."
+    ],
+    "source": "https://en.wikipedia.org/wiki/500_yen_coin",
+    "images": [
+      {
+        "url": "assets/jp-500-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:500_yen_bicolor_clad_coin_obverse.jpg",
+        "author": "Heavy Frisker",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-500-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:500_yen_bicolor_clad_coin_reverse.jpg",
+        "author": "Heavy Frisker",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

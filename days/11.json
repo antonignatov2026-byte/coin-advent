@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-indian",
+    "title": "Цент «Индейская голова»",
+    "country": "США",
+    "period": "1859–1909",
+    "material": "Медно-никелевый сплав, с 1864 года бронза",
+    "story": "Джеймс Лонгакр изобразил аллегорию Свободы в перьевом уборе. Монета прошла через Гражданскую войну, когда нехватка металла заставила изменить её состав.",
+    "facts": [
+      "Это аллегория Свободы, а не портрет конкретного индейца.",
+      "Щит над венком появился в 1860 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indian_Head_cent",
+    "images": [
+      {
+        "url": "assets/am-indian-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1860-1C-Indian_Head_Cent_(wreath_%26_shield).jpg",
+        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс (кадрирование общей фотографии)"
+      },
+      {
+        "url": "assets/am-indian-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1860-1C-Indian_Head_Cent_(wreath_%26_shield).jpg",
+        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс (кадрирование общей фотографии)"
+      }
+    ]
+  },
+  {
+    "id": "eu-franc",
+    "title": "Франк «Сеятельница»",
+    "country": "Франция",
+    "period": "1899",
+    "material": "Серебро 835-й пробы",
+    "story": "Сеятельница Оскара Роти олицетворяет республику, сеющую идеи будущего. На серебряном франке 1899 года её силуэт стал символом Третьей республики. Позднее этот мотив вернулся на французские монеты XX века.",
+    "facts": [
+      "Новый франк 1960 года равнялся 100 старым.",
+      "Образ Сеятельницы позднее появился и на французских евро."
+    ],
+    "source": "https://en.wikipedia.org/wiki/French_franc",
+    "images": [
+      {
+        "url": "assets/eu-franc-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_avers.png",
+        "author": "Original upload : Lyhana8",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-franc-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_revers.png",
+        "author": "Original upload : Lyhana8",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-149134",
+    "title": "Монета Чандрагупты II: лучник",
+    "country": "Индия",
+    "period": "около 400 н. э.",
+    "material": "Золото",
+    "story": "Царь с луком представлял силу правителя державы Гуптов. Золотая монета была и ценностью, и небольшим изображением царской власти.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1977.62."
+    ],
+    "source": "https://clevelandart.org/art/1977.62",
+    "images": [
+      {
+        "url": "assets/world-cma-149134-0.jpg",
+        "source": "https://clevelandart.org/art/1977.62",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-149134-1.jpg",
+        "source": "https://clevelandart.org/art/1977.62",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

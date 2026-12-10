@@ -1,0 +1,117 @@
+[
+  {
+    "id": "am-double-eagle",
+    "title": "Двадцать долларов Сент-Годенса",
+    "country": "США",
+    "period": "1907–1933",
+    "material": "Золото 90%, медь 10%",
+    "story": "Теодор Рузвельт хотел превратить американские деньги в произведения искусства и привлёк Огастеса Сент-Годенса. Свобода с факелом и летящий орёл стали результатом этого художественного обновления.",
+    "facts": [
+      "Название double eagle означает номинал двадцать долларов.",
+      "Ранние выпуски 1907 года имели высокий рельеф."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saint-Gaudens_double_eagle",
+    "images": [
+      {
+        "url": "assets/am-double-eagle-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1907-G$20-Saint_Gaudens_(Roman,_high_relief).jpg",
+        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс (кадрирование общей фотографии)"
+      },
+      {
+        "url": "assets/am-double-eagle-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1907-G$20-Saint_Gaudens_(Roman,_high_relief).jpg",
+        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс (кадрирование общей фотографии)"
+      }
+    ]
+  },
+  {
+    "id": "eu-ducat",
+    "title": "Венецианский дукат",
+    "country": "Венецианская республика",
+    "period": "Около 1400 года",
+    "material": "Золото",
+    "story": "Золотой дукат Венеции стал международной торговой монетой благодаря устойчивому весу и высокой пробе. На традиционном изображении святой Марк вручает знамя коленопреклонённому дожу.",
+    "facts": [
+      "Золотой дукат введён в Венеции в 1284 году.",
+      "Позднее венецианский тип стал известен как цехин."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ducat",
+    "images": [
+      {
+        "url": "assets/eu-ducat-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_Ducato_1400.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 460,
+          "box": [
+            0,
+            0,
+            480,
+            460
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-ducat-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Venezia_Ducato_1400.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 460,
+          "box": [
+            480,
+            0,
+            960,
+            460
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "eg-five-piastres",
+    "title": "Пять египетских пиастров",
+    "country": "Египет",
+    "period": "1984",
+    "material": "Медно-никелевый сплав",
+    "story": "Пять пиастров — маленькая часть египетского фунта. Арабские надписи показывают, как по-разному может выглядеть привычная запись денежного номинала.",
+    "facts": [
+      "Сто пиастров составляют один фунт.",
+      "На египетских деньгах встречаются даты по двум календарям."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Egyptian_pound",
+    "images": [
+      {
+        "url": "assets/eg-five-piastres-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5qershObverse1984.jpg",
+        "author": "OneMeVz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/eg-five-piastres-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5qershReverse1984.jpg",
+        "author": "OneMeVz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

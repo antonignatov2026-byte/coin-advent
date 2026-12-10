@@ -1,0 +1,117 @@
+[
+  {
+    "id": "am-kennedy",
+    "title": "Полдоллара Кеннеди",
+    "country": "США",
+    "period": "С 1964 года",
+    "material": "1964: серебро 90%; 1965–1970: серебро 40%; позднее медно-никелевый сплав",
+    "story": "После убийства Джона Кеннеди новый полдоллара подготовили необычайно быстро. Миллионы людей сохраняли его как памятный предмет, и из повседневных расчётов монета почти исчезла.",
+    "facts": [
+      "Первые монеты выпущены в 1964 году.",
+      "Оборот основан на президентской печати."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kennedy_half_dollar",
+    "images": [
+      {
+        "url": "assets/am-kennedy-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Half_Dollar_Obverse_2015.png",
+        "author": "United States Mint",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-kennedy-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:US_50_Cent_Rev.png",
+        "author": "United States Mint",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-theresa",
+    "title": "Талер Марии Терезии",
+    "country": "Австрия",
+    "period": "1780, дата типа",
+    "material": "Серебро 833-й пробы",
+    "story": "Этот торговый талер пережил свою императрицу на столетия. После смерти Марии Терезии его продолжали чеканить с датой 1780; он пользовался доверием далеко за пределами Европы.",
+    "facts": [
+      "Стандартная масса — около 28,07 г.",
+      "Дата 1780 не доказывает, что экземпляр отчеканен именно в этом году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Maria_Theresa_thaler",
+    "images": [
+      {
+        "url": "assets/eu-theresa-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tallero_di_Maria_Teresa.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 468,
+          "box": [
+            0,
+            0,
+            480,
+            468
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-theresa-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tallero_di_Maria_Teresa.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 468,
+          "box": [
+            480,
+            0,
+            960,
+            468
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "au-shilling-1910",
+    "title": "Шиллинг Эдуарда VII",
+    "country": "Австралия",
+    "period": "1910",
+    "material": "Серебро 925-й пробы",
+    "story": "На небольшом серебряном шиллинге встретились британский королевский портрет и австралийская государственная символика. Это деньги эпохи до десятичного доллара.",
+    "facts": [
+      "Двадцать шиллингов составляли фунт.",
+      "Десятичная реформа состоялась 14 февраля 1966 года."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Australian_shilling",
+    "images": [
+      {
+        "url": "assets/au-shilling-1910-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1910-Australian-Shilling-Obverse.jpg",
+        "author": "Australian Coin Information",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/au-shilling-1910-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1910-Australian-Shilling-Reverse.jpg",
+        "author": "Australian Coin Information",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

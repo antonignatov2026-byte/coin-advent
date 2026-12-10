@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-standing",
+    "title": "Квотер «Стоящая Свобода»",
+    "country": "США",
+    "period": "1916–1930",
+    "material": "Серебро 90%, медь 10%",
+    "story": "Свобода стоит у прохода со щитом и оливковой ветвью: готовность защищаться сочетается с надеждой на мир. Герман Макнил создал образ накануне вступления США в Первую мировую войну.",
+    "facts": [
+      "Номинал — 25 центов.",
+      "В 1917 году костюм Свободы изменили, добавив кольчугу."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Standing_Liberty_quarter",
+    "images": [
+      {
+        "url": "assets/am-standing-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Standing_Liberty_Quarter_Type2_1924D_Obverse.png",
+        "author": "John Baumgart (Variety Slabbing Service) for the image; Hermon MacNeil for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-standing-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Standing_Liberty_Quarter_Type2_1924D_Reverse.png",
+        "author": "John Baumgart (Variety Slabbing Service) for the image; Hermon MacNeil for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-finland",
+    "title": "10 марок",
+    "country": "Финляндия",
+    "period": "1930",
+    "material": "Алюминиевая бронза",
+    "story": "Марка была введена в Финляндии ещё в 1860 году, во времена Великого княжества. Монета 1930 года уже принадлежит независимой республике и её собственной денежной системе.",
+    "facts": [
+      "Марка делилась на 100 пенни.",
+      "Финляндия перешла на наличные евро в 2002 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
+    "images": [
+      {
+        "url": "assets/eu-finland-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10markkaa1930o.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-finland-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10markkaa1930.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-143311",
+    "title": "Серебряная монета с клеймами",
+    "country": "Индия, Раджастхан",
+    "period": "400–300 до н. э.",
+    "material": "Серебро",
+    "story": "Вместо единого рисунка на этой древней монете поставлены отдельные клейма. Такие деньги напоминают, что ранняя чеканка могла обходиться без круглого кружка и царского портрета.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1967.243."
+    ],
+    "source": "https://clevelandart.org/art/1967.243",
+    "images": [
+      {
+        "url": "assets/world-cma-143311-0.jpg",
+        "source": "https://clevelandart.org/art/1967.243",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-143311-1.jpg",
+        "source": "https://clevelandart.org/art/1967.243",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

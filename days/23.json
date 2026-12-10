@@ -1,0 +1,117 @@
+[
+  {
+    "id": "am-can-cent",
+    "title": "Канадский цент с кленовыми листьями",
+    "country": "Канада",
+    "period": "1937, Георг VI",
+    "material": "Бронза",
+    "story": "Два кленовых листа Джорджа Крюгера Грея сделали маленькую монету национальным символом. Рост стоимости изготовления привёл к прекращению чеканки, хотя цент остался расчётной единицей.",
+    "facts": [
+      "Выдачу центов прекратили в 2013 году.",
+      "Наличные итоги обычно округляют до пяти центов."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penny_(Canadian_coin)",
+    "images": [
+      {
+        "url": "assets/am-can-cent-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_VI_1937_-ONE_CENT_b_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-can-cent-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_VI_1937_-ONE_CENT_a_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-thaler",
+    "title": "Талер Леопольда V",
+    "country": "Австрия, Тироль",
+    "period": "1621",
+    "material": "Серебро",
+    "story": "Талер — крупная серебряная монета, ставшая символом европейской торговли раннего Нового времени. Выпуск Леопольда V представляет тирольскую ветвь габсбургской денежной истории.",
+    "facts": [
+      "Название происходит от иоахимсталера.",
+      "От слова «талер» произошло название «доллар»."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Thaler",
+    "images": [
+      {
+        "url": "assets/eu-thaler-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_thaler_Leopold_V_of_Austria_-_1621.png",
+        "author": "Windrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 478,
+          "box": [
+            0,
+            0,
+            480,
+            478
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-thaler-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_thaler_Leopold_V_of_Austria_-_1621.png",
+        "author": "Windrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 478,
+          "box": [
+            480,
+            0,
+            960,
+            478
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "jp-1-yen",
+    "title": "1 иена: молодой росток",
+    "country": "Япония",
+    "period": "Тип с 1955 года",
+    "material": "Алюминий",
+    "story": "Росток на лёгкой монете напоминает о развитии. Одна иена настолько легка, что её можно осторожно удержать на поверхности воды благодаря поверхностному натяжению.",
+    "facts": [
+      "Масса монеты — один грамм.",
+      "На фото выпуск 64-го года Сёва, 1989 года."
+    ],
+    "source": "https://en.wikipedia.org/wiki/1_yen_coin",
+    "images": [
+      {
+        "url": "assets/jp-1-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1yen_showa64_reverse.jpg",
+        "author": "1yen_showa64.jpg: Monaneko\nderivative work: Ospalh (talk)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-1-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1yen_showa64_obverse.jpg",
+        "author": "1yen_showa64.jpg: Monaneko\nderivative work: Ospalh (talk)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

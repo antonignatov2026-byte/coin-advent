@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-mercury",
+    "title": "Дайм «Крылатая Свобода»",
+    "country": "США",
+    "period": "1916–1945",
+    "material": "Серебро 90%, медь 10%",
+    "story": "Крылатый головной убор Свободы означал свободу мысли. Публика приняла фигуру за Меркурия, и неофициальное название закрепилось. На обороте фасции соседствуют с оливковой ветвью.",
+    "facts": [
+      "Автор — Адольф Вайнман.",
+      "Дайм равен десяти центам."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mercury_dime",
+    "images": [
+      {
+        "url": "assets/am-mercury-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1943D_Mercury_Dime_obverse-cutout.png",
+        "author": "BrandonBigheart for the photograph; Adolph Weinman for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-mercury-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1943D_Mercury_Dime_reverse-cutout.png",
+        "author": "BrandonBigheart for the photograph; Adolph Weinman for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-norway",
+    "title": "Одна крона Хокона VII",
+    "country": "Норвегия",
+    "period": "1940",
+    "material": "Медно-никелевый сплав",
+    "story": "Монограмма H7 принадлежит Хокону VII, первому королю независимой Норвегии после разрыва унии со Швецией в 1905 году. Дата 1940 напоминает о начале немецкой оккупации страны.",
+    "facts": [
+      "Крона введена в 1875 году.",
+      "Одна крона делится на 100 эре."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Norwegian_krone",
+    "images": [
+      {
+        "url": "assets/eu-norway-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Norway_1_Krone_1940_obverse_H7_monogram.jpg",
+        "author": "$1LENCE D00600D",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-norway-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Norway_1_Krone_1940_reverse.jpg",
+        "author": "$1LENCE D00600D",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-169347",
+    "title": "Индо-греческая монета с Александром",
+    "country": "Афганистан, Бактрия",
+    "period": "около 200–1 до н. э.",
+    "material": "Серебро",
+    "story": "Музей описывает портрет Александра в львиной шкуре: образ связывает завоевателя с Гераклом. Память о нём пережила его собственное царство.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 2011.210."
+    ],
+    "source": "https://clevelandart.org/art/2011.210",
+    "images": [
+      {
+        "url": "assets/world-cma-169347-0.jpg",
+        "source": "https://clevelandart.org/art/2011.210",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-169347-1.jpg",
+        "source": "https://clevelandart.org/art/2011.210",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

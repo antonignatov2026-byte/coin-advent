@@ -1,0 +1,117 @@
+[
+  {
+    "id": "am-morgan",
+    "title": "Доллар Моргана",
+    "country": "США",
+    "period": "1878–1904; 1921",
+    "material": "Серебро 90%, медь 10%",
+    "story": "Доллар Джорджа Моргана связан с государственной закупкой серебра американских рудников. Портрет Свободы и орёл сделали его одним из узнаваемых символов монет Дикого Запада.",
+    "facts": [
+      "Назван по фамилии гравёра.",
+      "Чеканился на нескольких монетных дворах, включая Карсон-Сити."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Morgan_dollar",
+    "images": [
+      {
+        "url": "assets/am-morgan-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1879S_Morgan_Dollar_NGC_MS67plus_Obverse.png",
+        "author": "Brandon Grossardt for the coin image.  George T. Morgan for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-morgan-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1879S_Morgan_Dollar_NGC_MS67plus_Reverse.png",
+        "author": "Brandon Grossardt for the coin image.  George T. Morgan for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-denarius",
+    "title": "Денарий Марка Сергия Сила",
+    "country": "Римская республика",
+    "period": "116–115 годы до н. э.",
+    "material": "Серебро",
+    "story": "Римский денежный магистрат Марк Сергий Сил поместил на монету память о воинской доблести своего рода. Республиканские денарии ещё до императорских портретов служили средством семейной и политической репрезентации.",
+    "facts": [
+      "Серебряный денарий введён около 211 года до н. э.",
+      "Сюжеты республиканских монет часто прославляли предков магистрата."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Denarius",
+    "images": [
+      {
+        "url": "assets/eu-denarius-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sergia_1_54083.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 470,
+          "box": [
+            0,
+            0,
+            480,
+            470
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-denarius-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sergia_1_54083.jpg",
+        "author": "CNG",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 960,
+          "sourceHeight": 470,
+          "box": [
+            480,
+            0,
+            960,
+            470
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "za-krugerrand",
+    "title": "Крюгерранд: золото и спрингбок",
+    "country": "ЮАР",
+    "period": "2017; тип с 1967 года",
+    "material": "Золото 916,7-й пробы",
+    "story": "Крюгерранд сделал инвестиционное золото узнаваемым во всём мире. Портрет Пауля Крюгера и бегущий спрингбок стали его постоянными образами.",
+    "facts": [
+      "В полной монете содержится одна тройская унция чистого золота.",
+      "Медь в сплаве повышает прочность и придаёт тёплый оттенок."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Krugerrand",
+    "images": [
+      {
+        "url": "assets/za-krugerrand-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_oz_Krugerrand_2017_Bildseite.png",
+        "author": "Gruener Panda",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/za-krugerrand-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_oz_Krugerrand_2017_Wertseite.png",
+        "author": "Gruener Panda",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-walking",
+    "title": "Полдоллара «Шагающая Свобода»",
+    "country": "США",
+    "period": "1916–1947",
+    "material": "Серебро 90%, медь 10%",
+    "story": "Свобода движется к восходящему солнцу, неся ветви лавра и дуба. Композиция Адольфа Вайнмана стала настолько популярной, что позднее её вернули на серебряном инвестиционном орле.",
+    "facts": [
+      "Оборот украшает орлан на скале.",
+      "Этот рисунок использован на American Silver Eagle с 1986 года."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Walking_Liberty_half_dollar",
+    "images": [
+      {
+        "url": "assets/am-walking-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Walking_Liberty_Half_Dollar_1945D_Obverse.png",
+        "author": "Brandon Grossardt for the image; Adolph A. Weinman for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-walking-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Walking_Liberty_Half_Dollar_1945D_Reverse.png",
+        "author": "Brandon Grossardt for the image; Adolph A. Weinman for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-portugal",
+    "title": "Один эскудо",
+    "country": "Португалия",
+    "period": "1993",
+    "material": "Никелевая латунь",
+    "story": "Эскудо сменил реал после установления Португальской республики. Название означает «щит» и связано с геральдической традицией на европейских деньгах.",
+    "facts": [
+      "Введён в 1911 году.",
+      "Один эскудо делился на 100 сентаво."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Portuguese_escudo",
+    "images": [
+      {
+        "url": "assets/eu-portugal-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo_2.JPG",
+        "author": "Numizmat 675",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-portugal-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo.JPG",
+        "author": "Numizmat 675",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "au-penny-1911",
+    "title": "Австралийский пенни Георга V",
+    "country": "Австралия",
+    "period": "1911",
+    "material": "Бронза",
+    "story": "Первая австралийская серия пенни появилась в 1911 году. На одной стороне — монарх, на другой — номинал в венке: ещё не привычный кенгуру.",
+    "facts": [
+      "Один шиллинг равнялся 12 пенсам.",
+      "Кенгуру появился на пенни позднее, в 1938 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Australian_penny",
+    "images": [
+      {
+        "url": "assets/au-penny-1911-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Specimen_Coin_-_1_Penny,_Australia,_1911_(Obverse).jpg",
+        "author": "Naomi Andrzejeski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/au-penny-1911-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Specimen_Coin_-_1_Penny,_Australia,_1911.jpg",
+        "author": "Naomi Andrzejeski",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

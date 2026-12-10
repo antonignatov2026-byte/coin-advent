@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-mex-eight",
+    "title": "Восемь реалов Мексики",
+    "country": "Мексика",
+    "period": "1840, тип «Свобода в сиянии»",
+    "material": "Серебро, приблизительно 90,3%",
+    "story": "После независимости Мексика сохранила международный авторитет серебряных восьмиреаловиков. Фригийский колпак в лучах заменил королевский портрет, а орёл с змеёй обозначил республику.",
+    "facts": [
+      "Восемь реалов соответствовали одному песо.",
+      "Такие монеты широко обращались в международной торговле."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mexican_peso",
+    "images": [
+      {
+        "url": "assets/am-mex-eight-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:8_reales_Mexico_-_1840_GoPJ.png",
+        "author": "Windrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс (кадрирование общей фотографии)"
+      },
+      {
+        "url": "assets/am-mex-eight-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:8_reales_Mexico_-_1840_GoPJ.png",
+        "author": "Windrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс (кадрирование общей фотографии)"
+      }
+    ]
+  },
+  {
+    "id": "eu-crown",
+    "title": "Коронационная крона",
+    "country": "Великобритания",
+    "period": "1953",
+    "material": "Медно-никелевый сплав",
+    "story": "Крупная крона 1953 года выпущена к коронации Елизаветы II. Конный портрет королевы продолжает традицию торжественных изображений монарха на британских монетах.",
+    "facts": [
+      "Номинал — пять шиллингов.",
+      "Кроны XX века часто выпускались в памятных целях."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Crown_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-crown-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Crown_1953_obverse.jpg",
+        "author": "Welkinridge",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-crown-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Crown_1953_reverse.jpg",
+        "author": "Welkinridge",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-160958",
+    "title": "Золотая монета Вимы Кадфиза",
+    "country": "Индия",
+    "period": "100–III век н. э.",
+    "material": "Золото",
+    "story": "При Виме Кадфизе золотая чеканка стала важной частью кушанского денежного мира. Торговые связи соединяли Индию с Центральной Азией.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1999.225."
+    ],
+    "source": "https://clevelandart.org/art/1999.225",
+    "images": [
+      {
+        "url": "assets/world-cma-160958-0.jpg",
+        "source": "https://clevelandart.org/art/1999.225",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-160958-1.jpg",
+        "source": "https://clevelandart.org/art/1999.225",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

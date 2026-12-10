@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-jefferson",
+    "title": "Пять центов Джефферсона",
+    "country": "США",
+    "period": "1938–2003, классический портрет",
+    "material": "Медь 75%, никель 25%; военные выпуски имели иной состав",
+    "story": "Феликс Шлаг победил в конкурсе на новый никель. На обороте он поместил Монтичелло — усадьбу Томаса Джефферсона, связывая монету с архитектурой и идеями третьего президента.",
+    "facts": [
+      "Монтичелло находится в Виргинии.",
+      "Во время Второй мировой войны часть никеля заменяли серебряным сплавом."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jefferson_nickel",
+    "images": [
+      {
+        "url": "assets/am-jefferson-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Jefferson-Nickel-Unc-Obv.jpg",
+        "author": "design is by Felix Schlag",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-jefferson-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:US_Nickel_2013_Rev.png",
+        "author": "United States Mint",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-vreneli",
+    "title": "20 франков «Вренели»",
+    "country": "Швейцария",
+    "period": "1897–1949, тип",
+    "material": "Золото 900-й пробы",
+    "story": "Женский портрет на фоне Альп сделал швейцарский золотой двадцатифранковик любимцем коллекционеров. Народное прозвище «Вренели» — уменьшительная форма женского имени, а не официальный номинал.",
+    "facts": [
+      "Стандартная масса — около 6,45 г.",
+      "На реверсе изображён швейцарский щит."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Vreneli",
+    "images": [
+      {
+        "url": "assets/eu-vreneli-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20_Schweizer_Franken_Goldvreneli.png",
+        "author": "CoinInvest GmbH",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-vreneli-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20_Schweizer_Franken_Goldvrenzeli_Wertseite.png",
+        "author": "StoneX Bullion GmbH",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-169350",
+    "title": "Тетрадрахма Евкратида I",
+    "country": "Афганистан, Бактрия",
+    "period": "170–145 до н. э.",
+    "material": "Серебро",
+    "story": "Евкратид правил в Бактрии во II веке до нашей эры. Его серебряная чеканка показывает, как греческое искусство портрета распространилось в Центральную Азию.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 2011.211."
+    ],
+    "source": "https://clevelandart.org/art/2011.211",
+    "images": [
+      {
+        "url": "assets/world-cma-169350-0.jpg",
+        "source": "https://clevelandart.org/art/2011.211",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-169350-1.jpg",
+        "source": "https://clevelandart.org/art/2011.211",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-roosevelt",
+    "title": "Дайм Рузвельта",
+    "country": "США",
+    "period": "С 1946 года",
+    "material": "До 1964 года серебро 90%; затем медно-никелевый плакированный сплав",
+    "story": "Портрет Франклина Рузвельта появился вскоре после его смерти. Выбор дайма напоминал о поддержанной им борьбе с полиомиелитом и кампании March of Dimes.",
+    "facts": [
+      "Автор портрета — Джон Синнок.",
+      "Факел на обороте сопровождают дубовая и оливковая ветви."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roosevelt_dime",
+    "images": [
+      {
+        "url": "assets/am-roosevelt-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1996-S_dime_obverse.jpg",
+        "author": "Coin: John S. Sinnock. Image: Heritage Auctions",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-roosevelt-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1996-S_dime_reverse.jpg",
+        "author": "Coin: John S. Sinnock. Image: Heritage Auctions",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-sweden",
+    "title": "Одна шведская крона",
+    "country": "Швеция",
+    "period": "1973",
+    "material": "Медно-никелевый сплав",
+    "story": "Шведская крона возникла при создании Скандинавского монетного союза. Союз давно распался, но название денежной единицы сохранилось в нескольких северных странах.",
+    "facts": [
+      "Введена в 1873 году.",
+      "Крона делится на 100 эре."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Swedish_krona",
+    "images": [
+      {
+        "url": "assets/eu-sweden-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Swedish_Krona_(obverse).jpg",
+        "author": "Cookieman1.1.1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-sweden-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Swedish_Krona_(reverse).jpg",
+        "author": "Cookieman1.1.1",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-97349",
+    "title": "Тетрадрахма Антиоха VIII",
+    "country": "Сирия, Антиохия",
+    "period": "112–110 до н. э.",
+    "material": "Серебро",
+    "story": "Портрет Антиоха VIII и Зевс на обороте рассказывают о Селевкидах. Греческая царская традиция стала частью денежной истории Сирии.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1916.974."
+    ],
+    "source": "https://clevelandart.org/art/1916.974",
+    "images": [
+      {
+        "url": "assets/world-cma-97349-0.jpg",
+        "source": "https://clevelandart.org/art/1916.974",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-97349-1.jpg",
+        "source": "https://clevelandart.org/art/1916.974",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

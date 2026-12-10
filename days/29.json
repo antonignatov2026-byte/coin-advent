@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-brazil",
+    "title": "Один реал — 50 лет Всеобщей декларации прав человека",
+    "country": "Бразилия",
+    "period": "1998",
+    "material": "Биметалл: медно-никелевый центр, латунное кольцо",
+    "story": "Памятный реал отметил пятидесятилетие принятия Всеобщей декларации прав человека. Он принадлежит второй серии монет реала, появившейся после денежной стабилизации 1994 года.",
+    "facts": [
+      "Номинал — один бразильский реал.",
+      "Декларация принята Генеральной Ассамблеей ООН в 1948 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brazilian_real",
+    "images": [
+      {
+        "url": "assets/am-brazil-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-real-1998-direitos-humanos-anverso-2.png",
+        "author": "Photograph: User:Avelludo. Design: Central Bank of Brazil.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-brazil-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-real-1998-direitos-humanos-reverso.png",
+        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-sixpence",
+    "title": "Шестипенсовик",
+    "country": "Великобритания",
+    "period": "1962",
+    "material": "Медно-никелевый сплав",
+    "story": "Шестипенсовик часто сохраняли как талисман на удачу и клали невесте в туфлю. После десятичной реформы он некоторое время оставался в обращении как два с половиной новых пенса.",
+    "facts": [
+      "Половина шиллинга.",
+      "Окончательно изъят из обращения в 1980 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sixpence_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-sixpence-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-sixpence-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-160964",
+    "title": "Золотая монета Хувишки",
+    "country": "Индия",
+    "period": "около 106–149 н. э.",
+    "material": "Золото",
+    "story": "Кушанские цари выпускали золото на перекрёстке торговых путей. На их монетах соседствовали образы разных религиозных традиций.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1999.227."
+    ],
+    "source": "https://clevelandart.org/art/1999.227",
+    "images": [
+      {
+        "url": "assets/world-cma-160964-0.jpg",
+        "source": "https://clevelandart.org/art/1999.227",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-160964-1.jpg",
+        "source": "https://clevelandart.org/art/1999.227",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

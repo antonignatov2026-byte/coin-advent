@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-can-dime",
+    "title": "Канадские десять центов «Блюноуз»",
+    "country": "Канада",
+    "period": "Рисунок с 1937 года",
+    "material": "В 1974 году — никель",
+    "story": "Знаменитая шхуна Bluenose была и рабочим рыболовным судном, и победительницей гонок. Монета Эмануэля Хана превратила морскую историю Атлантической Канады в повседневный знак.",
+    "facts": [
+      "На фотографиях — выпуск 1974 года.",
+      "Название Bluenose связано с Новой Шотландией."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dime_(Canadian_coin)",
+    "images": [
+      {
+        "url": "assets/am-can-dime-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Canadian_dime_1974_obverse.png",
+        "author": "Greatbaconbits",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-can-dime-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Canadian_dime_1974_reverse.png",
+        "author": "Greatbaconbits",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-florin",
+    "title": "Флорин Елизаветы II",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Медно-никелевый сплав",
+    "story": "Флорин появился в 1849 году как первый осторожный шаг к десятичной системе: он стоил одну десятую фунта. После реформы 1971 года старые флорины продолжали ходить как монеты в десять пенсов.",
+    "facts": [
+      "2 шиллинга = 24 старых пенса.",
+      "На реверсе — национальные растения королевства."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Florin_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-florin-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-florin-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "jp-10-yen",
+    "title": "10 иен: храм Бёдо-ин",
+    "country": "Япония",
+    "period": "Тип с 1951 года",
+    "material": "Бронза",
+    "story": "На десяти иенах изображён павильон Феникса храма Бёдо-ин в Удзи. Монета превращает выдающийся памятник архитектуры в маленький ежедневный музей.",
+    "facts": [
+      "Храм Бёдо-ин находится возле Киото.",
+      "На другой стороне — число 10 и растительный орнамент."
+    ],
+    "source": "https://en.wikipedia.org/wiki/10_yen_coin",
+    "images": [
+      {
+        "url": "assets/jp-10-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_Yen_Showa_obverse.png",
+        "author": "Numista",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-10-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_Yen_Showa_reverse.png",
+        "author": "Numista",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

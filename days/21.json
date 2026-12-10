@@ -1,0 +1,117 @@
+[
+  {
+    "id": "am-peace",
+    "title": "Доллар мира",
+    "country": "США",
+    "period": "1921–1928; 1934–1935",
+    "material": "Серебро 90%, медь 10%",
+    "story": "Энтони де Франчиски создал доллар в память о мире после Первой мировой войны. Орёл отдыхает на скале, а слово PEACE прямо сообщает смысл композиции.",
+    "facts": [
+      "Первый выпуск имел высокий рельеф.",
+      "Моделью для Свободы послужила жена скульптора Тереза."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Peace_dollar",
+    "images": [
+      {
+        "url": "assets/am-peace-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1921-1$-Peace_dollar.jpg",
+        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс (кадрирование общей фотографии)"
+      },
+      {
+        "url": "assets/am-peace-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1921-1$-Peace_dollar.jpg",
+        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс (кадрирование общей фотографии)"
+      }
+    ]
+  },
+  {
+    "id": "eu-sestertius",
+    "title": "Сестерций Адриана",
+    "country": "Римская империя",
+    "period": "117–138 годы н. э.",
+    "material": "Орихалк (латунь)",
+    "story": "Крупный сестерций давал мастерам место для подробных портретов и сюжетов. При Адриане, много путешествовавшем по империи, монетные изображения рассказывали о власти и римском мире.",
+    "facts": [
+      "В имперской системе четыре сестерция равнялись денарию.",
+      "Орихалк имел золотистый оттенок."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sestertius",
+    "images": [
+      {
+        "url": "assets/eu-sestertius-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hadrian_Sestertius.jpg",
+        "author": "Автор указан на странице файла",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Аверс",
+        "crop": {
+          "sourceWidth": 377,
+          "sourceHeight": 178,
+          "box": [
+            0,
+            0,
+            188,
+            178
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      },
+      {
+        "url": "assets/eu-sestertius-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hadrian_Sestertius.jpg",
+        "author": "Автор указан на странице файла",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "label": "Реверс",
+        "crop": {
+          "sourceWidth": 377,
+          "sourceHeight": 178,
+          "box": [
+            188,
+            0,
+            377,
+            178
+          ],
+          "note": "Кадрирование общего снимка обеих сторон"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ke-five-shillings",
+    "title": "Пять кенийских шиллингов",
+    "country": "Кения",
+    "period": "Биметаллический тип 1990-х — 2000-х годов",
+    "material": "Биметалл",
+    "story": "Кольцо и сердцевина разных оттенков помогают узнавать монету на ощупь и на глаз. Кенийский шиллинг появился после распада общей восточноафриканской валюты.",
+    "facts": [
+      "Кенийский шиллинг введён в 1966 году.",
+      "Один шиллинг делится на сто центов."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kenyan_shilling",
+    "images": [
+      {
+        "url": "assets/ke-five-shillings-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya05shillingbmobv.jpg",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/ke-five-shillings-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya05shillingbmrev.jpg",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

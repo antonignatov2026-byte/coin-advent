@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-can-nickel",
+    "title": "Канадские пять центов с бобром",
+    "country": "Канада",
+    "period": "1946, Георг VI",
+    "material": "Никель",
+    "story": "Бобр напоминает о торговле мехом, сыгравшей большую роль в истории Канады. Его силуэт на скале стал устойчивым знаком пятицентовой монеты.",
+    "facts": [
+      "Рисунок создал Джордж Крюгер Грей.",
+      "Номинал — пять канадских центов."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nickel_(Canadian_coin)",
+    "images": [
+      {
+        "url": "assets/am-can-nickel-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_FIVE_CENTS_1946_-NICKEL_b_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-can-nickel-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_FIVE_CENTS_1946_-NICKEL_a_-_Flickr_-_woody1778a.jpg",
+        "author": "The coin design: G.E. Kruger Gray (1880-1943) (initials KG on the coin)\nThis photograph: Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-groszy",
+    "title": "10 грошей",
+    "country": "Польша",
+    "period": "1923",
+    "material": "Никель",
+    "story": "Десять грошей 1923 года относятся к восстановлению национальной денежной системы Польши после независимости. Орёл обозначает республику, а на обороте номинал окружён растительным орнаментом.",
+    "facts": [
+      "Один злотый делится на 100 грошей.",
+      "Современная деноминация злотого проведена в 1995 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polish_z%C5%82oty",
+    "images": [
+      {
+        "url": "assets/eu-groszy-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_groszy_back.jpg",
+        "author": "http://cenum.pl/katalog/Polska/II_RP/Obiegowe/",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-groszy-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_groszy_front.jpg",
+        "author": "http://cenum.pl/katalog/Polska/II_RP/Obiegowe/",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "jp-5-yen",
+    "title": "5 иен: рис и колесо",
+    "country": "Япония",
+    "period": "Тип с 1959 года",
+    "material": "Латунь",
+    "story": "Рисовый колос, вода и зубчатое колесо рассказывают о сельском хозяйстве, море и промышленности Японии. Отверстие стало частью узнаваемого силуэта.",
+    "facts": [
+      "Название «го-эн» созвучно слову о счастливой связи.",
+      "Номинал записан иероглифами."
+    ],
+    "source": "https://en.wikipedia.org/wiki/5_yen_coin",
+    "images": [
+      {
+        "url": "assets/jp-5-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5_Yen_Heisei.png",
+        "author": "Rafael Pinheiro Aquino",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-5-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5_yen_heisei_rev.png",
+        "author": "Rafael Pinheiro Aquino",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

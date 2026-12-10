@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-franklin",
+    "title": "Полдоллара Франклина",
+    "country": "США",
+    "period": "1948–1963",
+    "material": "Серебро 90%, медь 10%",
+    "story": "На монете встретились Бенджамин Франклин и Колокол Свободы. Маленький орёл рядом с колоколом удовлетворял законодательное требование об изображении орла на этом номинале.",
+    "facts": [
+      "Франклин не был президентом США.",
+      "Монету сменил полдоллара Кеннеди в 1964 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Franklin_half_dollar",
+    "images": [
+      {
+        "url": "assets/am-franklin-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Franklin_Half_1963_D_Obverse.png",
+        "author": "John Baumgart (Variety Slabbing Service) for the image; John R. Sinnock for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-franklin-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Franklin_Half_1963_D_Reverse.png",
+        "author": "John Baumgart (Variety Slabbing Service) for the image; John R. Sinnock for the coin design.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-finland5",
+    "title": "Пять марок",
+    "country": "Финляндия",
+    "period": "1936",
+    "material": "Алюминиевая бронза",
+    "story": "Финская марка возникла в 1860 году, а после независимости стала валютой республики. Пятимарковая монета 1936 года представляет денежное обращение межвоенной Северной Европы.",
+    "facts": [
+      "Марка делилась на 100 пенни.",
+      "Национальная валюта уступила место наличным евро в 2002 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
+    "images": [
+      {
+        "url": "assets/eu-finland5-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5markkaa1936o.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-finland5-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5_Markkaa_1936.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "au-florin-1910",
+    "title": "Первый австралийский флорин",
+    "country": "Австралия",
+    "period": "1910",
+    "material": "Серебро 925-й пробы",
+    "story": "Флорин с портретом Эдуарда VII относится к первому выпуску серебряных монет Австралийского Союза. Герб напоминает о создании нового государства.",
+    "facts": [
+      "Флорин стоил два шиллинга.",
+      "В 1966 году его заменили двадцатью центами."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Australian_florin",
+    "images": [
+      {
+        "url": "assets/au-florin-1910-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Obverse_of_1910_Australia_Florin_coin.jpg",
+        "author": "Heritage Auctions",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/au-florin-1910-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Reverse_of_1910_King_Edward_VII_Australian_florin.jpg",
+        "author": "Heritage Auctions",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

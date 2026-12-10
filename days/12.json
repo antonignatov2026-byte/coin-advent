@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-buffalo",
+    "title": "Пять центов «Бизон»",
+    "country": "США",
+    "period": "1913–1938",
+    "material": "Медь 75%, никель 25%",
+    "story": "Скульптор Джеймс Эрл Фрейзер посвятил монету коренным народам и животному-символу американских равнин. Рельефный портрет и бизон резко отличались от прежней академической символики.",
+    "facts": [
+      "Номинал — пять центов.",
+      "В первый год изменили рельеф основания под бизоном."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Buffalo_nickel",
+    "images": [
+      {
+        "url": "assets/am-buffalo-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Buffalo_nickel_obverse.png",
+        "author": "LoneEagle33",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-buffalo-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Buffalo_nickel_reverse.png",
+        "author": "LoneEagle33",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-napoleon",
+    "title": "20 франков Наполеона",
+    "country": "Франция",
+    "period": "XI год республики (1802–1803)",
+    "material": "Золото 900-й пробы",
+    "story": "Золотые двадцать франков называют «наполеоном». Первые выпуски относятся к консульству Бонапарта: республиканский календарь ещё действовал, хотя власть уже сосредоточилась в его руках.",
+    "facts": [
+      "Стандартная масса — около 6,45 г.",
+      "Французский золотой стандарт повлиял на Латинский монетный союз."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Napol%C3%A9on_%28coin%29",
+    "images": [
+      {
+        "url": "assets/eu-napoleon-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:An_XI_Obv.JPG",
+        "author": "Luger229 (talk) (Uploads)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-napoleon-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:An_XI_Rev.JPG",
+        "author": "Luger229 (talk) (Uploads)",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-161219",
+    "title": "Тетрадрахма Деметрия I",
+    "country": "Афганистан, Бактрия",
+    "period": "200–190 до н. э.",
+    "material": "Серебро",
+    "story": "Греческие царства существовали далеко к востоку от Средиземноморья. Эта серебряная монета из Бактрии напоминает о наследии походов Александра.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1999.318."
+    ],
+    "source": "https://clevelandart.org/art/1999.318",
+    "images": [
+      {
+        "url": "assets/world-cma-161219-0.jpg",
+        "source": "https://clevelandart.org/art/1999.318",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-161219-1.jpg",
+        "source": "https://clevelandart.org/art/1999.318",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]

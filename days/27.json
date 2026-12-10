@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-can-victoria-dime",
+    "title": "Десять центов провинции Канада",
+    "country": "Канада",
+    "period": "1858",
+    "material": "Серебро 925",
+    "story": "Первые десять центов с Викторией появились ещё до образования Канадской конфедерации. Десятичная система упрощала расчёты и сближала денежный оборот с соседними Соединёнными Штатами.",
+    "facts": [
+      "Монета выпущена для провинции Канада.",
+      "Канадская конфедерация образована в 1867 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dime_(Canadian_coin)",
+    "images": [
+      {
+        "url": "assets/am-can-victoria-dime-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_VICTORIA_1858_-10_CENTS_CANADA%27S_FIRST_DIME_b_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-can-victoria-dime-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_VICTORIA_1858_-10_CENTS_CANADA%27S_FIRST_DIME_a_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-farthing",
+    "title": "Фартинг Георга V",
+    "country": "Великобритания",
+    "period": "1919",
+    "material": "Бронза",
+    "story": "Фартинг составлял четверть пенни: мелочь для самых небольших покупок. На выпуске 1919 года ещё изображена Британия; позднее её сменил крошечный крапивник.",
+    "facts": [
+      "В фунте было 960 фартингов.",
+      "Фартинги перестали быть законным платёжным средством в 1961 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Farthing_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-farthing-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1919farthingobv.jpg",
+        "author": "John Alan Elson for image, Bernard Mackennal for coin",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-farthing-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1919farthingrev.jpg",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "jp-100-yen",
+    "title": "100 иен: сакура",
+    "country": "Япония",
+    "period": "Тип с 1967 года",
+    "material": "Медно-никелевый сплав",
+    "story": "Сакура стала главным рисунком ста иен. Ранние монеты этого номинала были серебряными, но для массового обращения металл заменили более доступным сплавом.",
+    "facts": [
+      "На монете изображены цветы вишни.",
+      "Номинал сто иен введён в 1957 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/100_yen_coin",
+    "images": [
+      {
+        "url": "assets/jp-100-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:100_Yen_R%C3%BCckseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:100_Yen_R%C3%BCckseite.jpg",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-100-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:100_Yen_Vorderseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:100_Yen_Vorderseite.jpg",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

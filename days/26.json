@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-can-quarter",
+    "title": "Серебряные 25 центов Георга V",
+    "country": "Канада",
+    "period": "1911–1936",
+    "material": "Серебро; в 1917 году проба 925",
+    "story": "До карибу канадский квотер украшали корона и венок из кленовых листьев. Портрет Георга V на другой стороне напоминал о связи доминиона с британской монархией.",
+    "facts": [
+      "На фотографиях — выпуск 1917 года.",
+      "Номинал — четверть канадского доллара."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Quarter_(Canadian_coin)",
+    "images": [
+      {
+        "url": "assets/am-can-quarter-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_V_1917_-25_CENTS_b_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/am-can-quarter-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_V_1917_-25_CENTS_a_-_Flickr_-_woody1778a.jpg",
+        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "eu-halfcrown",
+    "title": "Полукрона",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Медно-никелевый сплав",
+    "story": "Полукрона была крупной повседневной монетой старой британской системы. Её стоимость — два шиллинга и шесть пенсов — хорошо показывает, насколько непривычным был счёт до десятичной реформы.",
+    "facts": [
+      "Равнялась одной восьмой фунта.",
+      "Последний регулярный выпуск состоялся в 1967 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Half_crown_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-halfcrown-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-halfcrown-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "jp-50-yen",
+    "title": "50 иен: хризантемы",
+    "country": "Япония",
+    "period": "Тип с 1967 года",
+    "material": "Медно-никелевый сплав",
+    "story": "Хризантемы окружают центральное отверстие. У японских монет нет обязательного портрета правителя: растения и архитектура рассказывают о стране иначе.",
+    "facts": [
+      "Центральное отверстие помогает отличать номинал.",
+      "Современный тип меньше прежних пятидесяти иен."
+    ],
+    "source": "https://en.wikipedia.org/wiki/50_yen_coin",
+    "images": [
+      {
+        "url": "assets/jp-50-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:50_Yen_R%C3%BCckseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:50_Yen_R%C3%BCckseite.jpg",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-50-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:50_Yen_Vorderseite.jpg",
+        "author": "This image: Theresamerkel; based on File:50yen-S42.jpg by As6673. Coin design by Bank of Japan.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:50_Yen_Vorderseite.jpg",
+        "label": "Сторона 2"
+      }
+    ]
+  }
+]

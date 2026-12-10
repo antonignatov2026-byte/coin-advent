@@ -1,0 +1,95 @@
+[
+  {
+    "id": "am-brazil-centavo",
+    "title": "Один сентаво Бразилии — Педру Алвариш Кабрал",
+    "country": "Бразилия",
+    "period": "Вторая серия, 1998–2004",
+    "material": "Сталь с медным покрытием",
+    "story": "На самой маленькой монете второй серии реала появился мореплаватель Педру Алвариш Кабрал. Его экспедиция достигла берегов Бразилии в 1500 году; парусник рядом с портретом напоминает об эпохе океанских путешествий.",
+    "facts": [
+      "Номинал — одна сотая реала.",
+      "Из-за низкой покупательной способности выпуск этого номинала прекратили."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brazilian_real",
+    "images": [
+      {
+        "url": "assets/am-brazil-centavo-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-centavo-real-2003.png",
+        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Аверс (кадрирование общей фотографии)"
+      },
+      {
+        "url": "assets/am-brazil-centavo-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-centavo-real-2003.png",
+        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "label": "Реверс (кадрирование общей фотографии)"
+      }
+    ]
+  },
+  {
+    "id": "eu-threepence",
+    "title": "Двенадцатигранные три пенса",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Никелевая латунь",
+    "story": "Угловатый трёхпенсовик было легко узнать на ощупь. Его латунная версия появилась в эпоху Георга VI, а решётка на реверсе выпусков Елизаветы II напоминает о королевской символике.",
+    "facts": [
+      "Монета имеет 12 граней.",
+      "Три старых пенса составляли четверть шиллинга."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Threepence_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-threepence-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_threepence_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-threepence-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_threepence_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ]
+  },
+  {
+    "id": "world-cma-160961",
+    "title": "Золотая монета Васудевы I",
+    "country": "Индия",
+    "period": "около 142/145+",
+    "material": "Золото",
+    "story": "Золото кушанского царя Васудевы I показывает, как монетные изображения сохраняли власть и религиозные символы огромного царства.",
+    "facts": [
+      "Экземпляр хранится в Художественном музее Кливленда.",
+      "Инвентарный номер: 1999.226."
+    ],
+    "source": "https://clevelandart.org/art/1999.226",
+    "images": [
+      {
+        "url": "assets/world-cma-160961-0.jpg",
+        "source": "https://clevelandart.org/art/1999.226",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Аверс — левая часть музейного снимка"
+      },
+      {
+        "url": "assets/world-cma-160961-1.jpg",
+        "source": "https://clevelandart.org/art/1999.226",
+        "author": "The Cleveland Museum of Art",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "label": "Реверс — правая часть музейного снимка"
+      }
+    ]
+  }
+]
