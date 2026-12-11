@@ -1,95 +1,118 @@
 [
   {
-    "id": "am-indian",
-    "title": "Цент «Индейская голова»",
-    "country": "США",
-    "period": "1859–1909",
-    "material": "Медно-никелевый сплав, с 1864 года бронза",
-    "story": "Джеймс Лонгакр изобразил аллегорию Свободы в перьевом уборе. Монета прошла через Гражданскую войну, когда нехватка металла заставила изменить её состав.",
+    "id": "budget-br-rugby",
+    "title": "1 реал — регби",
+    "country": "Бразилия",
+    "period": "Серия Рио-2016, 2014–2016",
+    "material": "Биметалл",
+    "story": "Оборотная памятная монета посвящена виду спорта из программы Олимпиады в Рио-де-Жанейро. Это обычный биметалл, а не дорогой серебряный коллекционный выпуск.",
     "facts": [
-      "Это аллегория Свободы, а не портрет конкретного индейца.",
-      "Щит над венком появился в 1860 году."
+      "Фото представляет тип: для покупки выбирайте обычный выпуск из обращения."
     ],
-    "source": "https://en.wikipedia.org/wiki/Indian_Head_cent",
+    "price": [
+      150,
+      400
+    ],
     "images": [
       {
-        "url": "assets/am-indian-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1860-1C-Indian_Head_Cent_(wreath_%26_shield).jpg",
-        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-        "label": "Аверс (кадрирование общей фотографии)"
+        "url": "assets/budget-br-rugby-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Rugby).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/am-indian-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1860-1C-Indian_Head_Cent_(wreath_%26_shield).jpg",
-        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-        "label": "Реверс (кадрирование общей фотографии)"
+        "url": "assets/budget-br-rugby-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Rugby).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-franc",
-    "title": "Франк «Сеятельница»",
-    "country": "Франция",
-    "period": "1899",
-    "material": "Серебро 835-й пробы",
-    "story": "Сеятельница Оскара Роти олицетворяет республику, сеющую идеи будущего. На серебряном франке 1899 года её силуэт стал символом Третьей республики. Позднее этот мотив вернулся на французские монеты XX века.",
+    "id": "jp-100-yen",
+    "title": "100 иен: сакура",
+    "country": "Япония",
+    "period": "Тип с 1967 года",
+    "material": "Медно-никелевый сплав",
+    "story": "Сакура стала главным рисунком ста иен. Ранние монеты этого номинала были серебряными, но для массового обращения металл заменили более доступным сплавом.",
     "facts": [
-      "Новый франк 1960 года равнялся 100 старым.",
-      "Образ Сеятельницы позднее появился и на французских евро."
+      "На монете изображены цветы вишни.",
+      "Номинал сто иен введён в 1957 году."
     ],
-    "source": "https://en.wikipedia.org/wiki/French_franc",
+    "source": "https://en.wikipedia.org/wiki/100_yen_coin",
     "images": [
       {
-        "url": "assets/eu-franc-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_avers.png",
-        "author": "Original upload : Lyhana8",
+        "url": "assets/jp-100-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:100_Yen_R%C3%BCckseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:100_Yen_R%C3%BCckseite.jpg",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/jp-100-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:100_Yen_Vorderseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:100_Yen_Vorderseite.jpg",
+        "label": "Сторона 2"
+      }
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "eu-penny",
+    "title": "Бронзовый пенни",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Бронза",
+    "story": "Большой бронзовый пенни принадлежит миру фунтов, шиллингов и пенсов. Британия на обороте связывала современную монету с античным образом острова.",
+    "facts": [
+      "До реформы фунт делился на 240 пенсов.",
+      "Десятичный переход произошёл 15 февраля 1971 года."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Penny_%28British_pre-decimal_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-penny-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_obverse.png",
+        "author": "Scan: Retroplum",
         "license": "Public domain",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-franc-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_revers.png",
-        "author": "Original upload : Lyhana8",
+        "url": "assets/eu-penny-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_reverse.png",
+        "author": "Scan: Retroplum",
         "license": "Public domain",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Реверс"
       }
-    ]
-  },
-  {
-    "id": "world-cma-149134",
-    "title": "Монета Чандрагупты II: лучник",
-    "country": "Индия",
-    "period": "около 400 н. э.",
-    "material": "Золото",
-    "story": "Царь с луком представлял силу правителя державы Гуптов. Золотая монета была и ценностью, и небольшим изображением царской власти.",
-    "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1977.62."
     ],
-    "source": "https://clevelandart.org/art/1977.62",
-    "images": [
-      {
-        "url": "assets/world-cma-149134-0.jpg",
-        "source": "https://clevelandart.org/art/1977.62",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
-      },
-      {
-        "url": "assets/world-cma-149134-1.jpg",
-        "source": "https://clevelandart.org/art/1977.62",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
-      }
-    ]
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

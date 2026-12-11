@@ -1,117 +1,118 @@
 [
   {
-    "id": "am-morgan",
-    "title": "Доллар Моргана",
-    "country": "США",
-    "period": "1878–1904; 1921",
-    "material": "Серебро 90%, медь 10%",
-    "story": "Доллар Джорджа Моргана связан с государственной закупкой серебра американских рудников. Портрет Свободы и орёл сделали его одним из узнаваемых символов монет Дикого Запада.",
+    "id": "budget-br1a",
+    "title": "1 реал — первая серия",
+    "country": "Бразилия",
+    "period": "1994",
+    "material": "Нержавеющая сталь",
+    "story": "Первый реал был одноцветным. Позднее его сменил биметаллический тип, который легче отличить от мелких номиналов.",
     "facts": [
-      "Назван по фамилии гравёра.",
-      "Чеканился на нескольких монетных дворах, включая Карсон-Сити."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Morgan_dollar",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-morgan-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1879S_Morgan_Dollar_NGC_MS67plus_Obverse.png",
-        "author": "Brandon Grossardt for the coin image.  George T. Morgan for the coin design.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br1a-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$01_1994_coin.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-morgan-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1879S_Morgan_Dollar_NGC_MS67plus_Reverse.png",
-        "author": "Brandon Grossardt for the coin image.  George T. Morgan for the coin design.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br1a-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$01_1994_coin.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-denarius",
-    "title": "Денарий Марка Сергия Сила",
-    "country": "Римская республика",
-    "period": "116–115 годы до н. э.",
-    "material": "Серебро",
-    "story": "Римский денежный магистрат Марк Сергий Сил поместил на монету память о воинской доблести своего рода. Республиканские денарии ещё до императорских портретов служили средством семейной и политической репрезентации.",
+    "id": "eg-five-piastres",
+    "title": "Пять египетских пиастров",
+    "country": "Египет",
+    "period": "1984",
+    "material": "Латунь",
+    "story": "Пирамиды на пяти пиастрах превращают древний памятник в повседневный денежный знак. Арабская каллиграфия на другой стороне обрамляет номинал небольшой монеты.",
     "facts": [
-      "Серебряный денарий введён около 211 года до н. э.",
-      "Сюжеты республиканских монет часто прославляли предков магистрата."
+      "Сто пиастров составляют один фунт.",
+      "На египетских деньгах встречаются даты по двум календарям."
     ],
-    "source": "https://en.wikipedia.org/wiki/Denarius",
+    "source": "https://en.wikipedia.org/wiki/Egyptian_pound",
     "images": [
       {
-        "url": "assets/eu-denarius-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sergia_1_54083.jpg",
-        "author": "CNG",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "label": "Аверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 470,
-          "box": [
-            0,
-            0,
-            480,
-            470
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
-      },
-      {
-        "url": "assets/eu-denarius-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sergia_1_54083.jpg",
-        "author": "CNG",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "label": "Реверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 470,
-          "box": [
-            480,
-            0,
-            960,
-            470
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
-      }
-    ]
-  },
-  {
-    "id": "za-krugerrand",
-    "title": "Крюгерранд: золото и спрингбок",
-    "country": "ЮАР",
-    "period": "2017; тип с 1967 года",
-    "material": "Золото 916,7-й пробы",
-    "story": "Крюгерранд сделал инвестиционное золото узнаваемым во всём мире. Портрет Пауля Крюгера и бегущий спрингбок стали его постоянными образами.",
-    "facts": [
-      "В полной монете содержится одна тройская унция чистого золота.",
-      "Медь в сплаве повышает прочность и придаёт тёплый оттенок."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Krugerrand",
-    "images": [
-      {
-        "url": "assets/za-krugerrand-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_oz_Krugerrand_2017_Bildseite.png",
-        "author": "Gruener Panda",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "assets/eg-five-piastres-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5qershObverse1984.jpg",
+        "author": "OneMeVz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "label": "Сторона 1"
       },
       {
-        "url": "assets/za-krugerrand-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_oz_Krugerrand_2017_Wertseite.png",
-        "author": "Gruener Panda",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "assets/eg-five-piastres-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5qershReverse1984.jpg",
+        "author": "OneMeVz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "label": "Сторона 2"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "eu-groszy",
+    "title": "10 грошей",
+    "country": "Польша",
+    "period": "1923",
+    "material": "Никель",
+    "story": "Десять грошей 1923 года относятся к восстановлению национальной денежной системы Польши после независимости. Орёл обозначает республику, а на обороте номинал окружён растительным орнаментом.",
+    "facts": [
+      "Один злотый делится на 100 грошей.",
+      "Современная деноминация злотого проведена в 1995 году."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Polish_z%C5%82oty",
+    "images": [
+      {
+        "url": "assets/eu-groszy-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_groszy_back.jpg",
+        "author": "http://cenum.pl/katalog/Polska/II_RP/Obiegowe/",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-groszy-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_groszy_front.jpg",
+        "author": "http://cenum.pl/katalog/Polska/II_RP/Obiegowe/",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

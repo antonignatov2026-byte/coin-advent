@@ -1,95 +1,117 @@
 [
   {
-    "id": "am-standing",
-    "title": "Квотер «Стоящая Свобода»",
-    "country": "США",
-    "period": "1916–1930",
-    "material": "Серебро 90%, медь 10%",
-    "story": "Свобода стоит у прохода со щитом и оливковой ветвью: готовность защищаться сочетается с надеждой на мир. Герман Макнил создал образ накануне вступления США в Первую мировую войну.",
+    "id": "budget-br1b",
+    "title": "1 реал — биметалл",
+    "country": "Бразилия",
+    "period": "Обычный тип с 1998 года",
+    "material": "Биметалл; состав менялся",
+    "story": "Два цвета металла помогают узнать основной номинал. На рисунке соседствуют аллегория Республики и геометрические мотивы.",
     "facts": [
-      "Номинал — 25 центов.",
-      "В 1917 году костюм Свободы изменили, добавив кольчугу."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Standing_Liberty_quarter",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-standing-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Standing_Liberty_Quarter_Type2_1924D_Obverse.png",
-        "author": "John Baumgart (Variety Slabbing Service) for the image; Hermon MacNeil for the coin design.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br1b-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$01_2013.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-standing-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Standing_Liberty_Quarter_Type2_1924D_Reverse.png",
-        "author": "John Baumgart (Variety Slabbing Service) for the image; Hermon MacNeil for the coin design.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br1b-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$01_2013.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-finland",
-    "title": "10 марок",
-    "country": "Финляндия",
-    "period": "1930",
-    "material": "Алюминиевая бронза",
-    "story": "Марка была введена в Финляндии ещё в 1860 году, во времена Великого княжества. Монета 1930 года уже принадлежит независимой республике и её собственной денежной системе.",
+    "id": "eu-halfcrown",
+    "title": "Полукрона",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Медно-никелевый сплав",
+    "story": "Полукрона была крупной повседневной монетой старой британской системы. Её стоимость — два шиллинга и шесть пенсов — хорошо показывает, насколько непривычным был счёт до десятичной реформы.",
     "facts": [
-      "Марка делилась на 100 пенни.",
-      "Финляндия перешла на наличные евро в 2002 году."
+      "Равнялась одной восьмой фунта.",
+      "Последний регулярный выпуск состоялся в 1967 году."
     ],
-    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
+    "source": "https://en.wikipedia.org/wiki/Half_crown_%28British_coin%29",
     "images": [
       {
-        "url": "assets/eu-finland-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:10markkaa1930o.JPG",
-        "author": "ArvidLundqvist",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "assets/eu-halfcrown-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-finland-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:10markkaa1930.JPG",
-        "author": "ArvidLundqvist",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "assets/eu-halfcrown-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "world-cma-143311",
-    "title": "Серебряная монета с клеймами",
-    "country": "Индия, Раджастхан",
-    "period": "400–300 до н. э.",
-    "material": "Серебро",
-    "story": "Вместо единого рисунка на этой древней монете поставлены отдельные клейма. Такие деньги напоминают, что ранняя чеканка могла обходиться без круглого кружка и царского портрета.",
+    "id": "budget-h9",
+    "title": "5 иен",
+    "country": "Япония",
+    "period": "2006",
+    "material": "Латунь",
+    "story": "Отверстие, рисовый колос и шестерня. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1967.243."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://clevelandart.org/art/1967.243",
+    "source": "https://commons.wikimedia.org/wiki/File:5_Yen_Vorderseite.jpg",
     "images": [
       {
-        "url": "assets/world-cma-143311-0.jpg",
-        "source": "https://clevelandart.org/art/1967.243",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-9-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:5_Yen_Vorderseite.jpg",
+        "author": "Misogi von Commons / Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:5_Yen_Vorderseite.jpg",
+        "label": "Аверс"
       },
       {
-        "url": "assets/world-cma-143311-1.jpg",
-        "source": "https://clevelandart.org/art/1967.243",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-9-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:5_Yen_R%C3%BCckseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:5_Yen_R%C3%BCckseite.jpg",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

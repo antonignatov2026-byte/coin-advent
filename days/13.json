@@ -1,95 +1,117 @@
 [
   {
-    "id": "am-jefferson",
-    "title": "Пять центов Джефферсона",
-    "country": "США",
-    "period": "1938–2003, классический портрет",
-    "material": "Медь 75%, никель 25%; военные выпуски имели иной состав",
-    "story": "Феликс Шлаг победил в конкурсе на новый никель. На обороте он поместил Монтичелло — усадьбу Томаса Джефферсона, связывая монету с архитектурой и идеями третьего президента.",
+    "id": "budget-br-25real",
+    "title": "1 реал — 25 лет реалу",
+    "country": "Бразилия",
+    "period": "2019",
+    "material": "Биметалл",
+    "story": "Денежной реформе 1994 года исполнилось 25 лет. Это не серебряная медаль, а памятная оборотная монета.",
     "facts": [
-      "Монтичелло находится в Виргинии.",
-      "Во время Второй мировой войны часть никеля заменяли серебряным сплавом."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Jefferson_nickel",
+    "price": [
+      150,
+      450
+    ],
     "images": [
       {
-        "url": "assets/am-jefferson-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Jefferson-Nickel-Unc-Obv.jpg",
-        "author": "design is by Felix Schlag",
+        "url": "assets/budget-br-25real-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-real-2019-25-anos.png",
+        "author": "Photograph: User:Avelludo. Design: Central Bank of Brazil.",
         "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-jefferson-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:US_Nickel_2013_Rev.png",
-        "author": "United States Mint",
+        "url": "assets/budget-br-25real-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-real-2019-25-anos.png",
+        "author": "Photograph: User:Avelludo. Design: Central Bank of Brazil.",
         "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-vreneli",
-    "title": "20 франков «Вренели»",
-    "country": "Швейцария",
-    "period": "1897–1949, тип",
-    "material": "Золото 900-й пробы",
-    "story": "Женский портрет на фоне Альп сделал швейцарский золотой двадцатифранковик любимцем коллекционеров. Народное прозвище «Вренели» — уменьшительная форма женского имени, а не официальный номинал.",
+    "id": "jp-1-yen",
+    "title": "1 иена: молодой росток",
+    "country": "Япония",
+    "period": "Тип с 1955 года",
+    "material": "Алюминий",
+    "story": "Росток на лёгкой монете напоминает о развитии. Одна иена настолько легка, что её можно осторожно удержать на поверхности воды благодаря поверхностному натяжению.",
     "facts": [
-      "Стандартная масса — около 6,45 г.",
-      "На реверсе изображён швейцарский щит."
+      "Масса монеты — один грамм.",
+      "На фото выпуск 64-го года Сёва, 1989 года."
     ],
-    "source": "https://en.wikipedia.org/wiki/Vreneli",
+    "source": "https://en.wikipedia.org/wiki/1_yen_coin",
     "images": [
       {
-        "url": "assets/eu-vreneli-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:20_Schweizer_Franken_Goldvreneli.png",
-        "author": "CoinInvest GmbH",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Аверс"
+        "url": "assets/jp-1-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1yen_showa64_reverse.jpg",
+        "author": "1yen_showa64.jpg: Monaneko\nderivative work: Ospalh (talk)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 1"
       },
       {
-        "url": "assets/eu-vreneli-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:20_Schweizer_Franken_Goldvrenzeli_Wertseite.png",
-        "author": "StoneX Bullion GmbH",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Реверс"
+        "url": "assets/jp-1-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1yen_showa64_obverse.jpg",
+        "author": "1yen_showa64.jpg: Monaneko\nderivative work: Ospalh (talk)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 2"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "world-cma-169350",
-    "title": "Тетрадрахма Евкратида I",
-    "country": "Афганистан, Бактрия",
-    "period": "170–145 до н. э.",
+    "id": "budget-h6",
+    "title": "10 копеек",
+    "country": "Российская империя",
+    "period": "1915",
     "material": "Серебро",
-    "story": "Евкратид правил в Бактрии во II веке до нашей эры. Его серебряная чеканка показывает, как греческое искусство портрета распространилось в Центральную Азию.",
+    "story": "Небольшая серебряная монета Николая II. До 500 ₽ встречаются недорогие экземпляры из обращения; за хорошую сохранность обычно просят больше.",
     "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 2011.211."
+      "До 500 ₽ — поиск бюджетного экземпляра, не цена отличной сохранности."
     ],
-    "source": "https://clevelandart.org/art/2011.211",
+    "source": "https://commons.wikimedia.org/wiki/File:10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_1915_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
     "images": [
       {
-        "url": "assets/world-cma-169350-0.jpg",
-        "source": "https://clevelandart.org/art/2011.211",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-6-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_1915_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+        "author": "Санкт-Петербургский монетный двор",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_1915_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+        "label": "Аверс"
       },
       {
-        "url": "assets/world-cma-169350-1.jpg",
-        "source": "https://clevelandart.org/art/2011.211",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-6-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_1915_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+        "author": "Санкт-Петербургский монетный двор",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:10_%D0%BA%D0%BE%D0%BF%D0%B5%D0%B5%D0%BA_1915_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      300,
+      500
+    ],
+    "priceSource": "https://auction.ru/offer/10_kopeek_1915_g_vs-i95238793702084.html",
+    "priceEvidence": "Архивный проход / предложение; наличие и итоговую стоимость проверяйте у продавца.",
+    "priceChecked": "2026-12-11",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

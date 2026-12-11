@@ -1,95 +1,117 @@
 [
   {
-    "id": "am-roosevelt",
-    "title": "Дайм Рузвельта",
-    "country": "США",
-    "period": "С 1946 года",
-    "material": "До 1964 года серебро 90%; затем медно-никелевый плакированный сплав",
-    "story": "Портрет Франклина Рузвельта появился вскоре после его смерти. Выбор дайма напоминал о поддержанной им борьбе с полиомиелитом и кампании March of Dimes.",
+    "id": "budget-br25b",
+    "title": "25 сентаво — Деодору",
+    "country": "Бразилия",
+    "period": "Тип с 1998 года",
+    "material": "Сталь с бронзовым покрытием",
+    "story": "Деодору да Фонсека стал первым президентом Бразилии после падения монархии. Его портрет помещён на золотистую разменную монету.",
     "facts": [
-      "Автор портрета — Джон Синнок.",
-      "Факел на обороте сопровождают дубовая и оливковая ветви."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Roosevelt_dime",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-roosevelt-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1996-S_dime_obverse.jpg",
-        "author": "Coin: John S. Sinnock. Image: Heritage Auctions",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br25b-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.25_2013.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-roosevelt-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1996-S_dime_reverse.jpg",
-        "author": "Coin: John S. Sinnock. Image: Heritage Auctions",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br25b-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.25_2013.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-sweden",
-    "title": "Одна шведская крона",
-    "country": "Швеция",
-    "period": "1973",
+    "id": "budget-au1",
+    "title": "1 цент — летучий кускус",
+    "country": "Австралия",
+    "period": "1966–1991",
+    "material": "Бронза",
+    "story": "Стюарт Девлин выбрал для самой маленькой австралийской монеты перьехвостого летучего кускуса. Десятичные центы пришли на смену пенсам в 1966 году.",
+    "facts": [
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
+    ],
+    "price": [
+      50,
+      300
+    ],
+    "images": [
+      {
+        "url": "assets/budget-au1-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:(1)Australian_one_cent-2.jpg",
+        "author": "Sardaka",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/budget-au1-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:(1)Australian_one_cent-1.jpg",
+        "author": "Sardaka",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Реверс"
+      }
+    ],
+    "source": "https://en.wikipedia.org/wiki/Australian_one-cent_coin",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/category/monety-avstralii/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "jp-50-yen",
+    "title": "50 иен: хризантемы",
+    "country": "Япония",
+    "period": "Тип с 1967 года",
     "material": "Медно-никелевый сплав",
-    "story": "Шведская крона возникла при создании Скандинавского монетного союза. Союз давно распался, но название денежной единицы сохранилось в нескольких северных странах.",
+    "story": "Хризантемы окружают центральное отверстие. У японских монет нет обязательного портрета правителя: растения и архитектура рассказывают о стране иначе.",
     "facts": [
-      "Введена в 1873 году.",
-      "Крона делится на 100 эре."
+      "Центральное отверстие помогает отличать номинал.",
+      "Современный тип меньше прежних пятидесяти иен."
     ],
-    "source": "https://en.wikipedia.org/wiki/Swedish_krona",
+    "source": "https://en.wikipedia.org/wiki/50_yen_coin",
     "images": [
       {
-        "url": "assets/eu-sweden-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_Swedish_Krona_(obverse).jpg",
-        "author": "Cookieman1.1.1",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Аверс"
+        "url": "assets/jp-50-yen-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:50_Yen_R%C3%BCckseite.jpg",
+        "author": "Bank of Japan",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:50_Yen_R%C3%BCckseite.jpg",
+        "label": "Сторона 1"
       },
       {
-        "url": "assets/eu-sweden-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_Swedish_Krona_(reverse).jpg",
-        "author": "Cookieman1.1.1",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Реверс"
+        "url": "assets/jp-50-yen-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:50_Yen_Vorderseite.jpg",
+        "author": "This image: Theresamerkel; based on File:50yen-S42.jpg by As6673. Coin design by Bank of Japan.",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:50_Yen_Vorderseite.jpg",
+        "label": "Сторона 2"
       }
-    ]
-  },
-  {
-    "id": "world-cma-97349",
-    "title": "Тетрадрахма Антиоха VIII",
-    "country": "Сирия, Антиохия",
-    "period": "112–110 до н. э.",
-    "material": "Серебро",
-    "story": "Портрет Антиоха VIII и Зевс на обороте рассказывают о Селевкидах. Греческая царская традиция стала частью денежной истории Сирии.",
-    "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1916.974."
     ],
-    "source": "https://clevelandart.org/art/1916.974",
-    "images": [
-      {
-        "url": "assets/world-cma-97349-0.jpg",
-        "source": "https://clevelandart.org/art/1916.974",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
-      },
-      {
-        "url": "assets/world-cma-97349-1.jpg",
-        "source": "https://clevelandart.org/art/1916.974",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
-      }
-    ]
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

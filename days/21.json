@@ -1,117 +1,117 @@
 [
   {
-    "id": "am-peace",
-    "title": "Доллар мира",
-    "country": "США",
-    "period": "1921–1928; 1934–1935",
-    "material": "Серебро 90%, медь 10%",
-    "story": "Энтони де Франчиски создал доллар в память о мире после Первой мировой войны. Орёл отдыхает на скале, а слово PEACE прямо сообщает смысл композиции.",
+    "id": "budget-br5a",
+    "title": "5 сентаво — первая серия",
+    "country": "Бразилия",
+    "period": "1994–1997",
+    "material": "Нержавеющая сталь",
+    "story": "Первые монеты реала показывали аллегорию Республики. Новая валюта 1994 года стала частью борьбы с инфляцией.",
     "facts": [
-      "Первый выпуск имел высокий рельеф.",
-      "Моделью для Свободы послужила жена скульптора Тереза."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Peace_dollar",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-peace-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1921-1$-Peace_dollar.jpg",
-        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-        "label": "Аверс (кадрирование общей фотографии)"
+        "url": "assets/budget-br5a-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.05_1995.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "label": "Аверс"
       },
       {
-        "url": "assets/am-peace-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1921-1$-Peace_dollar.jpg",
-        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-        "label": "Реверс (кадрирование общей фотографии)"
+        "url": "assets/budget-br5a-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.05_1995.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-sestertius",
-    "title": "Сестерций Адриана",
-    "country": "Римская империя",
-    "period": "117–138 годы н. э.",
-    "material": "Орихалк (латунь)",
-    "story": "Крупный сестерций давал мастерам место для подробных портретов и сюжетов. При Адриане, много путешествовавшем по империи, монетные изображения рассказывали о власти и римском мире.",
+    "id": "budget-h11",
+    "title": "100 вон",
+    "country": "Южная Корея",
+    "period": "1983",
+    "material": "Медно-никелевый сплав",
+    "story": "Адмирал Ли Сунсин. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "В имперской системе четыре сестерция равнялись денарию.",
-      "Орихалк имел золотистый оттенок."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Sestertius",
+    "source": "https://commons.wikimedia.org/wiki/File:100_won_1983_obverse.jpeg",
     "images": [
       {
-        "url": "assets/eu-sestertius-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Hadrian_Sestertius.jpg",
-        "author": "Автор указан на странице файла",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "label": "Аверс",
-        "crop": {
-          "sourceWidth": 377,
-          "sourceHeight": 178,
-          "box": [
-            0,
-            0,
-            188,
-            178
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/budget-hunter-coin-11-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:100_won_1983_obverse.jpeg",
+        "author": "The Bank of Korea",
+        "license": "South Korean currency",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:100_won_1983_obverse.jpeg",
+        "label": "Аверс"
       },
       {
-        "url": "assets/eu-sestertius-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Hadrian_Sestertius.jpg",
-        "author": "Автор указан на странице файла",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "label": "Реверс",
-        "crop": {
-          "sourceWidth": 377,
-          "sourceHeight": 178,
-          "box": [
-            188,
-            0,
-            377,
-            178
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/budget-hunter-coin-11-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:100_won_1983_reverse.jpeg",
+        "author": "The Bank of Korea",
+        "license": "South Korean currency",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:100_won_1983_reverse.jpeg",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "ke-five-shillings",
-    "title": "Пять кенийских шиллингов",
-    "country": "Кения",
-    "period": "Биметаллический тип 1990-х — 2000-х годов",
-    "material": "Биметалл",
-    "story": "Кольцо и сердцевина разных оттенков помогают узнавать монету на ощупь и на глаз. Кенийский шиллинг появился после распада общей восточноафриканской валюты.",
+    "id": "eu-portugal",
+    "title": "Один эскудо",
+    "country": "Португалия",
+    "period": "1993",
+    "material": "Никелевая латунь",
+    "story": "Эскудо сменил реал после установления Португальской республики. Название означает «щит» и связано с геральдической традицией на европейских деньгах.",
     "facts": [
-      "Кенийский шиллинг введён в 1966 году.",
-      "Один шиллинг делится на сто центов."
+      "Введён в 1911 году.",
+      "Один эскудо делился на 100 сентаво."
     ],
-    "source": "https://en.wikipedia.org/wiki/Kenyan_shilling",
+    "source": "https://en.wikipedia.org/wiki/Portuguese_escudo",
     "images": [
       {
-        "url": "assets/ke-five-shillings-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kenya05shillingbmobv.jpg",
-        "author": "John Alan Elson",
+        "url": "assets/eu-portugal-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo_2.JPG",
+        "author": "Numizmat 675",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "label": "Сторона 1"
+        "label": "Аверс"
       },
       {
-        "url": "assets/ke-five-shillings-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kenya05shillingbmrev.jpg",
-        "author": "John Alan Elson",
+        "url": "assets/eu-portugal-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo.JPG",
+        "author": "Numizmat 675",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "label": "Сторона 2"
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

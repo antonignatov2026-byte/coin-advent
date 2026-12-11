@@ -1,117 +1,119 @@
 [
   {
-    "id": "am-double-eagle",
-    "title": "Двадцать долларов Сент-Годенса",
-    "country": "США",
-    "period": "1907–1933",
-    "material": "Золото 90%, медь 10%",
-    "story": "Теодор Рузвельт хотел превратить американские деньги в произведения искусства и привлёк Огастеса Сент-Годенса. Свобода с факелом и летящий орёл стали результатом этого художественного обновления.",
+    "id": "am-brazil-centavo",
+    "title": "Один сентаво Бразилии — Педру Алвариш Кабрал",
+    "country": "Бразилия",
+    "period": "Вторая серия, 1998–2004",
+    "material": "Сталь с медным покрытием",
+    "story": "На самой маленькой монете второй серии реала появился мореплаватель Педру Алвариш Кабрал. Его экспедиция достигла берегов Бразилии в 1500 году; парусник рядом с портретом напоминает об эпохе океанских путешествий.",
     "facts": [
-      "Название double eagle означает номинал двадцать долларов.",
-      "Ранние выпуски 1907 года имели высокий рельеф."
+      "Номинал — одна сотая реала.",
+      "Из-за низкой покупательной способности выпуск этого номинала прекратили."
     ],
-    "source": "https://en.wikipedia.org/wiki/Saint-Gaudens_double_eagle",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_real",
     "images": [
       {
-        "url": "assets/am-double-eagle-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1907-G$20-Saint_Gaudens_(Roman,_high_relief).jpg",
-        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "url": "assets/am-brazil-centavo-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-centavo-real-2003.png",
+        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
         "license": "Public domain",
         "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
         "label": "Аверс (кадрирование общей фотографии)"
       },
       {
-        "url": "assets/am-double-eagle-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:NNC-US-1907-G$20-Saint_Gaudens_(Roman,_high_relief).jpg",
-        "author": "US Mint (coin), National Numismatic Collection (photograph by Jaclyn Nash)",
+        "url": "assets/am-brazil-centavo-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-centavo-real-2003.png",
+        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
         "license": "Public domain",
         "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
         "label": "Реверс (кадрирование общей фотографии)"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-ducat",
-    "title": "Венецианский дукат",
-    "country": "Венецианская республика",
-    "period": "Около 1400 года",
-    "material": "Золото",
-    "story": "Золотой дукат Венеции стал международной торговой монетой благодаря устойчивому весу и высокой пробе. На традиционном изображении святой Марк вручает знамя коленопреклонённому дожу.",
+    "id": "eu-franc",
+    "title": "Франк «Сеятельница»",
+    "country": "Франция",
+    "period": "1899",
+    "material": "Серебро 835-й пробы",
+    "story": "Сеятельница Оскара Роти олицетворяет республику, сеющую идеи будущего. На серебряном франке 1899 года её силуэт стал символом Третьей республики. Позднее этот мотив вернулся на французские монеты XX века.",
     "facts": [
-      "Золотой дукат введён в Венеции в 1284 году.",
-      "Позднее венецианский тип стал известен как цехин."
+      "Новый франк 1960 года равнялся 100 старым.",
+      "Образ Сеятельницы позднее появился и на французских евро."
     ],
-    "source": "https://en.wikipedia.org/wiki/Ducat",
+    "source": "https://en.wikipedia.org/wiki/French_franc",
     "images": [
       {
-        "url": "assets/eu-ducat-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Venezia_Ducato_1400.jpg",
-        "author": "CNG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "label": "Аверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 460,
-          "box": [
-            0,
-            0,
-            480,
-            460
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/eu-franc-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_avers.png",
+        "author": "Original upload : Lyhana8",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
       },
       {
-        "url": "assets/eu-ducat-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Venezia_Ducato_1400.jpg",
-        "author": "CNG",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "label": "Реверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 460,
-          "box": [
-            480,
-            0,
-            960,
-            460
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/eu-franc-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_franc_semeuse_revers.png",
+        "author": "Original upload : Lyhana8",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eg-five-piastres",
-    "title": "Пять египетских пиастров",
-    "country": "Египет",
-    "period": "1984",
-    "material": "Медно-никелевый сплав",
-    "story": "Пять пиастров — маленькая часть египетского фунта. Арабские надписи показывают, как по-разному может выглядеть привычная запись денежного номинала.",
+    "id": "eu-farthing",
+    "title": "Фартинг Георга V",
+    "country": "Великобритания",
+    "period": "1919",
+    "material": "Бронза",
+    "story": "Фартинг составлял четверть пенни: мелочь для самых небольших покупок. На выпуске 1919 года ещё изображена Британия; позднее её сменил крошечный крапивник.",
     "facts": [
-      "Сто пиастров составляют один фунт.",
-      "На египетских деньгах встречаются даты по двум календарям."
+      "В фунте было 960 фартингов.",
+      "Фартинги перестали быть законным платёжным средством в 1961 году."
     ],
-    "source": "https://en.wikipedia.org/wiki/Egyptian_pound",
+    "source": "https://en.wikipedia.org/wiki/Farthing_%28British_coin%29",
     "images": [
       {
-        "url": "assets/eg-five-piastres-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:5qershObverse1984.jpg",
-        "author": "OneMeVz",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "label": "Сторона 1"
+        "url": "assets/eu-farthing-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1919farthingobv.jpg",
+        "author": "John Alan Elson for image, Bernard Mackennal for coin",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
       },
       {
-        "url": "assets/eg-five-piastres-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:5qershReverse1984.jpg",
-        "author": "OneMeVz",
+        "url": "assets/eu-farthing-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1919farthingrev.jpg",
+        "author": "John Alan Elson",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "label": "Сторона 2"
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

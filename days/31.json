@@ -1,95 +1,116 @@
 [
   {
-    "id": "am-mex-eight",
-    "title": "Восемь реалов Мексики",
-    "country": "Мексика",
-    "period": "1840, тип «Свобода в сиянии»",
-    "material": "Серебро, приблизительно 90,3%",
-    "story": "После независимости Мексика сохранила международный авторитет серебряных восьмиреаловиков. Фригийский колпак в лучах заменил королевский портрет, а орёл с змеёй обозначил республику.",
+    "id": "budget-br-jk",
+    "title": "1 реал — Жуселину Кубичек",
+    "country": "Бразилия",
+    "period": "2002",
+    "material": "Биметалл",
+    "story": "Выпуск к столетию президента, при котором построили новую столицу — Бразилиа.",
     "facts": [
-      "Восемь реалов соответствовали одному песо.",
-      "Такие монеты широко обращались в международной торговле."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Mexican_peso",
+    "price": [
+      150,
+      450
+    ],
     "images": [
       {
-        "url": "assets/am-mex-eight-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:8_reales_Mexico_-_1840_GoPJ.png",
-        "author": "Windrain",
+        "url": "assets/budget-br-jk-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_real_Juscelino_Kubitschek.png",
+        "author": "Phamat123",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Аверс (кадрирование общей фотографии)"
-      },
-      {
-        "url": "assets/am-mex-eight-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:8_reales_Mexico_-_1840_GoPJ.png",
-        "author": "Windrain",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Реверс (кадрирование общей фотографии)"
-      }
-    ]
-  },
-  {
-    "id": "eu-crown",
-    "title": "Коронационная крона",
-    "country": "Великобритания",
-    "period": "1953",
-    "material": "Медно-никелевый сплав",
-    "story": "Крупная крона 1953 года выпущена к коронации Елизаветы II. Конный портрет королевы продолжает традицию торжественных изображений монарха на британских монетах.",
-    "facts": [
-      "Номинал — пять шиллингов.",
-      "Кроны XX века часто выпускались в памятных целях."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Crown_%28British_coin%29",
-    "images": [
-      {
-        "url": "assets/eu-crown-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Crown_1953_obverse.jpg",
-        "author": "Welkinridge",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-crown-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Coronation_Crown_1953_reverse.jpg",
-        "author": "Welkinridge",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-br-jk-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_real_Juscelino_Kubitschek.png",
+        "author": "Phamat123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "world-cma-160958",
-    "title": "Золотая монета Вимы Кадфиза",
-    "country": "Индия",
-    "period": "100–III век н. э.",
-    "material": "Золото",
-    "story": "При Виме Кадфизе золотая чеканка стала важной частью кушанского денежного мира. Торговые связи соединяли Индию с Центральной Азией.",
+    "id": "budget-br-bc",
+    "title": "1 реал — 40 лет Центральному банку",
+    "country": "Бразилия",
+    "period": "2005",
+    "material": "Биметалл",
+    "story": "Памятный рисунок напоминает об учреждении центрального банка в 1965 году.",
     "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1999.225."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://clevelandart.org/art/1999.225",
+    "price": [
+      150,
+      450
+    ],
     "images": [
       {
-        "url": "assets/world-cma-160958-0.jpg",
-        "source": "https://clevelandart.org/art/1999.225",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
+        "url": "assets/budget-br-bc-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_real_Central_Bank.png",
+        "author": "Phamat123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/world-cma-160958-1.jpg",
-        "source": "https://clevelandart.org/art/1999.225",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
+        "url": "assets/budget-br-bc-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_real_Central_Bank.png",
+        "author": "Phamat123",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "budget-br-sail",
+    "title": "1 реал — парусный спорт",
+    "country": "Бразилия",
+    "period": "Серия Рио-2016, 2014–2016",
+    "material": "Биметалл",
+    "story": "Оборотная памятная монета посвящена виду спорта из программы Олимпиады в Рио-де-Жанейро. Это обычный биметалл, а не дорогой серебряный коллекционный выпуск.",
+    "facts": [
+      "Фото представляет тип: для покупки выбирайте обычный выпуск из обращения."
+    ],
+    "price": [
+      150,
+      400
+    ],
+    "images": [
+      {
+        "url": "assets/budget-br-sail-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Sailing).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/budget-br-sail-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Sailing).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

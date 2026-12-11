@@ -1,117 +1,117 @@
 [
   {
-    "id": "am-can-cent",
-    "title": "Канадский цент с кленовыми листьями",
-    "country": "Канада",
-    "period": "1937, Георг VI",
-    "material": "Бронза",
-    "story": "Два кленовых листа Джорджа Крюгера Грея сделали маленькую монету национальным символом. Рост стоимости изготовления привёл к прекращению чеканки, хотя цент остался расчётной единицей.",
+    "id": "budget-br-50bc",
+    "title": "1 реал — 50 лет Центральному банку",
+    "country": "Бразилия",
+    "period": "2015",
+    "material": "Биметалл",
+    "story": "Круглый юбилей финансового учреждения отметили обычной биметаллической монетой для обращения.",
     "facts": [
-      "Выдачу центов прекратили в 2013 году.",
-      "Наличные итоги обычно округляют до пяти центов."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Penny_(Canadian_coin)",
+    "price": [
+      150,
+      450
+    ],
     "images": [
       {
-        "url": "assets/am-can-cent-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_VI_1937_-ONE_CENT_b_-_Flickr_-_woody1778a.jpg",
-        "author": "Jerry \"Woody\" from Edmonton, Canada",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "url": "assets/budget-br-50bc-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(50_Years_of_Central_Bank).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-can-cent-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_VI_1937_-ONE_CENT_a_-_Flickr_-_woody1778a.jpg",
-        "author": "Jerry \"Woody\" from Edmonton, Canada",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "url": "assets/budget-br-50bc-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(50_Years_of_Central_Bank).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-thaler",
-    "title": "Талер Леопольда V",
-    "country": "Австрия, Тироль",
-    "period": "1621",
-    "material": "Серебро",
-    "story": "Талер — крупная серебряная монета, ставшая символом европейской торговли раннего Нового времени. Выпуск Леопольда V представляет тирольскую ветвь габсбургской денежной истории.",
+    "id": "budget-h19",
+    "title": "1 динар",
+    "country": "Тунис",
+    "period": "1969",
+    "material": "Сплав",
+    "story": "Портрет Хабиба Бургибы. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Название происходит от иоахимсталера.",
-      "От слова «талер» произошло название «доллар»."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Thaler",
+    "source": "https://commons.wikimedia.org/wiki/File:1_Tunisian_Dinar_coin_-_1969.jpg",
     "images": [
       {
-        "url": "assets/eu-thaler-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_thaler_Leopold_V_of_Austria_-_1621.png",
-        "author": "Windrain",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Аверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 478,
-          "box": [
-            0,
-            0,
-            480,
-            478
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/budget-hunter-coin-19-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Tunisian_Dinar_coin_-_1969.jpg",
+        "author": "DrFO.Jr.Tn",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:1_Tunisian_Dinar_coin_-_1969.jpg",
+        "label": "Аверс"
       },
       {
-        "url": "assets/eu-thaler-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1_thaler_Leopold_V_of_Austria_-_1621.png",
-        "author": "Windrain",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Реверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 478,
-          "box": [
-            480,
-            0,
-            960,
-            478
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/budget-hunter-coin-19-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Tunisian_Dinar_coin_-_1969.jpg",
+        "author": "DrFO.Jr.Tn",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:1_Tunisian_Dinar_coin_-_1969.jpg",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "jp-1-yen",
-    "title": "1 иена: молодой росток",
-    "country": "Япония",
-    "period": "Тип с 1955 года",
-    "material": "Алюминий",
-    "story": "Росток на лёгкой монете напоминает о развитии. Одна иена настолько легка, что её можно осторожно удержать на поверхности воды благодаря поверхностному натяжению.",
+    "id": "eu-finland5",
+    "title": "Пять марок",
+    "country": "Финляндия",
+    "period": "1936",
+    "material": "Алюминиевая бронза",
+    "story": "Финская марка возникла в 1860 году, а после независимости стала валютой республики. Пятимарковая монета 1936 года представляет денежное обращение межвоенной Северной Европы.",
     "facts": [
-      "Масса монеты — один грамм.",
-      "На фото выпуск 64-го года Сёва, 1989 года."
+      "Марка делилась на 100 пенни.",
+      "Национальная валюта уступила место наличным евро в 2002 году."
     ],
-    "source": "https://en.wikipedia.org/wiki/1_yen_coin",
+    "source": "https://en.wikipedia.org/wiki/Finnish_markka",
     "images": [
       {
-        "url": "assets/jp-1-yen-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1yen_showa64_reverse.jpg",
-        "author": "1yen_showa64.jpg: Monaneko\nderivative work: Ospalh (talk)",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "label": "Сторона 1"
+        "url": "assets/eu-finland5-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5markkaa1936o.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/jp-1-yen-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1yen_showa64_obverse.jpg",
-        "author": "1yen_showa64.jpg: Monaneko\nderivative work: Ospalh (talk)",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "label": "Сторона 2"
+        "url": "assets/eu-finland5-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:5_Markkaa_1936.JPG",
+        "author": "ArvidLundqvist",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

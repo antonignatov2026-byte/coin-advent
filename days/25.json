@@ -1,65 +1,41 @@
 [
   {
-    "id": "am-can-dime",
-    "title": "Канадские десять центов «Блюноуз»",
-    "country": "Канада",
-    "period": "Рисунок с 1937 года",
-    "material": "В 1974 году — никель",
-    "story": "Знаменитая шхуна Bluenose была и рабочим рыболовным судном, и победительницей гонок. Монета Эмануэля Хана превратила морскую историю Атлантической Канады в повседневный знак.",
+    "id": "budget-br5b",
+    "title": "5 сентаво — Тирадентис",
+    "country": "Бразилия",
+    "period": "Тип с 1998 года",
+    "material": "Сталь с медным покрытием",
+    "story": "Тирадентис — участник движения за независимость Бразилии. Медный цвет получается благодаря покрытию стальной основы.",
     "facts": [
-      "На фотографиях — выпуск 1974 года.",
-      "Название Bluenose связано с Новой Шотландией."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Dime_(Canadian_coin)",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-can-dime-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Canadian_dime_1974_obverse.png",
-        "author": "Greatbaconbits",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "assets/budget-br5b-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.05_2010.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-can-dime-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Canadian_dime_1974_reverse.png",
-        "author": "Greatbaconbits",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "url": "assets/budget-br5b-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.05_2010.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Реверс"
       }
-    ]
-  },
-  {
-    "id": "eu-florin",
-    "title": "Флорин Елизаветы II",
-    "country": "Великобритания",
-    "period": "1967",
-    "material": "Медно-никелевый сплав",
-    "story": "Флорин появился в 1849 году как первый осторожный шаг к десятичной системе: он стоил одну десятую фунта. После реформы 1971 года старые флорины продолжали ходить как монеты в десять пенсов.",
-    "facts": [
-      "2 шиллинга = 24 старых пенса.",
-      "На реверсе — национальные растения королевства."
     ],
-    "source": "https://en.wikipedia.org/wiki/Florin_%28British_coin%29",
-    "images": [
-      {
-        "url": "assets/eu-florin-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_obverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "label": "Аверс"
-      },
-      {
-        "url": "assets/eu-florin-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_reverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "label": "Реверс"
-      }
-    ]
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
     "id": "jp-10-yen",
@@ -90,6 +66,53 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "label": "Сторона 2"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "eu-florin",
+    "title": "Флорин Елизаветы II",
+    "country": "Великобритания",
+    "period": "1967",
+    "material": "Медно-никелевый сплав",
+    "story": "Флорин появился в 1849 году как первый осторожный шаг к десятичной системе: он стоил одну десятую фунта. После реформы 1971 года старые флорины продолжали ходить как монеты в десять пенсов.",
+    "facts": [
+      "2 шиллинга = 24 старых пенса.",
+      "На реверсе — национальные растения королевства."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Florin_%28British_coin%29",
+    "images": [
+      {
+        "url": "assets/eu-florin-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/eu-florin-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_florin_1967_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
+      }
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

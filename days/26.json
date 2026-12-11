@@ -1,95 +1,116 @@
 [
   {
-    "id": "am-can-quarter",
-    "title": "Серебряные 25 центов Георга V",
-    "country": "Канада",
-    "period": "1911–1936",
-    "material": "Серебро; в 1917 году проба 925",
-    "story": "До карибу канадский квотер украшали корона и венок из кленовых листьев. Портрет Георга V на другой стороне напоминал о связи доминиона с британской монархией.",
+    "id": "budget-br10a",
+    "title": "10 сентаво — первая серия",
+    "country": "Бразилия",
+    "period": "1994–1997",
+    "material": "Нержавеющая сталь",
+    "story": "Сдержанный стальной дизайн первой серии реала резко отличается от позднейших медных по цвету монет.",
     "facts": [
-      "На фотографиях — выпуск 1917 года.",
-      "Номинал — четверть канадского доллара."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Quarter_(Canadian_coin)",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-can-quarter-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_V_1917_-25_CENTS_b_-_Flickr_-_woody1778a.jpg",
-        "author": "Jerry \"Woody\" from Edmonton, Canada",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "url": "assets/budget-br10a-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_centavos_1995.jpg",
+        "author": "Nicholas Gemini",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-can-quarter-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_GEORGE_V_1917_-25_CENTS_a_-_Flickr_-_woody1778a.jpg",
-        "author": "Jerry \"Woody\" from Edmonton, Canada",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "url": "assets/budget-br10a-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:10_centavos_1995_02.jpg",
+        "author": "Nicholas Gemini",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-halfcrown",
-    "title": "Полукрона",
-    "country": "Великобритания",
-    "period": "1967",
-    "material": "Медно-никелевый сплав",
-    "story": "Полукрона была крупной повседневной монетой старой британской системы. Её стоимость — два шиллинга и шесть пенсов — хорошо показывает, насколько непривычным был счёт до десятичной реформы.",
+    "id": "budget-h25",
+    "title": "1 шиллинг",
+    "country": "Австрия",
+    "period": "1959",
+    "material": "Сплав",
+    "story": "Орёл Австрийской Республики. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Равнялась одной восьмой фунта.",
-      "Последний регулярный выпуск состоялся в 1967 году."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Half_crown_%28British_coin%29",
+    "source": "https://commons.wikimedia.org/wiki/File:1959-Austria-1-schilling-d.jpg",
     "images": [
       {
-        "url": "assets/eu-halfcrown-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_obverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-hunter-coin-25-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1959-Austria-1-schilling-d.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-halfcrown-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_half_crown_1967_reverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-hunter-coin-25-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1959-Austria-1-schilling-r.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "jp-50-yen",
-    "title": "50 иен: хризантемы",
-    "country": "Япония",
-    "period": "Тип с 1967 года",
-    "material": "Медно-никелевый сплав",
-    "story": "Хризантемы окружают центральное отверстие. У японских монет нет обязательного портрета правителя: растения и архитектура рассказывают о стране иначе.",
+    "id": "budget-h26",
+    "title": "2 драхмы",
+    "country": "Греция",
+    "period": "1957",
+    "material": "Сплав",
+    "story": "Греческая монета королевского периода. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Центральное отверстие помогает отличать номинал.",
-      "Современный тип меньше прежних пятидесяти иен."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/50_yen_coin",
+    "source": "https://commons.wikimedia.org/wiki/File:1957-Grecia-2-dracme-d.jpg",
     "images": [
       {
-        "url": "assets/jp-50-yen-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:50_Yen_R%C3%BCckseite.jpg",
-        "author": "Bank of Japan",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/File:50_Yen_R%C3%BCckseite.jpg",
-        "label": "Сторона 1"
+        "url": "assets/budget-hunter-coin-26-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1957-Grecia-2-dracme-d.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/jp-50-yen-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:50_Yen_Vorderseite.jpg",
-        "author": "This image: Theresamerkel; based on File:50yen-S42.jpg by As6673. Coin design by Bank of Japan.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/File:50_Yen_Vorderseite.jpg",
-        "label": "Сторона 2"
+        "url": "assets/budget-hunter-coin-26-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1957-Grecia-2-dracme-r.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

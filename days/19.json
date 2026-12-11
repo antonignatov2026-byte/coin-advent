@@ -1,117 +1,117 @@
 [
   {
-    "id": "am-kennedy",
-    "title": "Полдоллара Кеннеди",
-    "country": "США",
-    "period": "С 1964 года",
-    "material": "1964: серебро 90%; 1965–1970: серебро 40%; позднее медно-никелевый сплав",
-    "story": "После убийства Джона Кеннеди новый полдоллара подготовили необычайно быстро. Миллионы людей сохраняли его как памятный предмет, и из повседневных расчётов монета почти исчезла.",
+    "id": "budget-br-judo",
+    "title": "1 реал — дзюдо",
+    "country": "Бразилия",
+    "period": "Серия Рио-2016, 2014–2016",
+    "material": "Биметалл",
+    "story": "Оборотная памятная монета посвящена виду спорта из программы Олимпиады в Рио-де-Жанейро. Это обычный биметалл, а не дорогой серебряный коллекционный выпуск.",
     "facts": [
-      "Первые монеты выпущены в 1964 году.",
-      "Оборот основан на президентской печати."
+      "Фото представляет тип: для покупки выбирайте обычный выпуск из обращения."
     ],
-    "source": "https://en.wikipedia.org/wiki/Kennedy_half_dollar",
+    "price": [
+      150,
+      400
+    ],
     "images": [
       {
-        "url": "assets/am-kennedy-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:US_Half_Dollar_Obverse_2015.png",
-        "author": "United States Mint",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br-judo-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Judo).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-kennedy-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:US_50_Cent_Rev.png",
-        "author": "United States Mint",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br-judo-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Judo).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-theresa",
-    "title": "Талер Марии Терезии",
-    "country": "Австрия",
-    "period": "1780, дата типа",
-    "material": "Серебро 833-й пробы",
-    "story": "Этот торговый талер пережил свою императрицу на столетия. После смерти Марии Терезии его продолжали чеканить с датой 1780; он пользовался доверием далеко за пределами Европы.",
+    "id": "eu-sixpence",
+    "title": "Шестипенсовик",
+    "country": "Великобритания",
+    "period": "1962",
+    "material": "Медно-никелевый сплав",
+    "story": "Шестипенсовик часто сохраняли как талисман на удачу и клали невесте в туфлю. После десятичной реформы он некоторое время оставался в обращении как два с половиной новых пенса.",
     "facts": [
-      "Стандартная масса — около 28,07 г.",
-      "Дата 1780 не доказывает, что экземпляр отчеканен именно в этом году."
+      "Половина шиллинга.",
+      "Окончательно изъят из обращения в 1980 году."
     ],
-    "source": "https://en.wikipedia.org/wiki/Maria_Theresa_thaler",
+    "source": "https://en.wikipedia.org/wiki/Sixpence_%28British_coin%29",
     "images": [
       {
-        "url": "assets/eu-theresa-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Tallero_di_Maria_Teresa.jpg",
-        "author": "CNG",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "label": "Аверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 468,
-          "box": [
-            0,
-            0,
-            480,
-            468
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/eu-sixpence-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_obverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Аверс"
       },
       {
-        "url": "assets/eu-theresa-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Tallero_di_Maria_Teresa.jpg",
-        "author": "CNG",
-        "license": "CC BY-SA 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "label": "Реверс",
-        "crop": {
-          "sourceWidth": 960,
-          "sourceHeight": 468,
-          "box": [
-            480,
-            0,
-            960,
-            468
-          ],
-          "note": "Кадрирование общего снимка обеих сторон"
-        }
+        "url": "assets/eu-sixpence-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_reverse.png",
+        "author": "Scan: Retroplum",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "au-shilling-1910",
-    "title": "Шиллинг Эдуарда VII",
-    "country": "Австралия",
-    "period": "1910",
-    "material": "Серебро 925-й пробы",
-    "story": "На небольшом серебряном шиллинге встретились британский королевский портрет и австралийская государственная символика. Это деньги эпохи до десятичного доллара.",
+    "id": "budget-h28",
+    "title": "1 динар",
+    "country": "Югославия",
+    "period": "1965",
+    "material": "Сплав",
+    "story": "Герб и номинал Югославии. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Двадцать шиллингов составляли фунт.",
-      "Десятичная реформа состоялась 14 февраля 1966 года."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Australian_shilling",
+    "source": "https://commons.wikimedia.org/wiki/File:1965-Jugoslavia-1-dinar-d.jpg",
     "images": [
       {
-        "url": "assets/au-shilling-1910-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1910-Australian-Shilling-Obverse.jpg",
-        "author": "Australian Coin Information",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Сторона 1"
+        "url": "assets/budget-hunter-coin-28-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1965-Jugoslavia-1-dinar-d.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/au-shilling-1910-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1910-Australian-Shilling-Reverse.jpg",
-        "author": "Australian Coin Information",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Сторона 2"
+        "url": "assets/budget-hunter-coin-28-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1965-Jugoslavia-1-dinar-r.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

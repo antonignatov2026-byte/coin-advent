@@ -1,95 +1,117 @@
 [
   {
-    "id": "am-can-silver-nickel",
-    "title": "Серебряные пять центов Виктории",
-    "country": "Канада",
-    "period": "1893",
-    "material": "Серебро 925",
-    "story": "До появления крупного никелевого пятицентовика канадские пять центов были маленькой серебряной монетой. Такие монеты прозвали «рыбьей чешуёй» за размер и тонкость.",
+    "id": "budget-br10b",
+    "title": "10 сентаво — Педру I",
+    "country": "Бразилия",
+    "period": "Тип с 1998 года",
+    "material": "Сталь с медным покрытием",
+    "story": "Педру I связан с провозглашением независимости Бразилии в 1822 году. Вторая серия реала рассказывает историю страны через портреты.",
     "facts": [
-      "На аверсе — королева Виктория.",
-      "Никелевую версию номинала ввели в 1922 году."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
+    ],
+    "price": [
+      50,
+      300
+    ],
+    "images": [
+      {
+        "url": "assets/budget-br10b-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.10_1998.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/budget-br10b-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.10_1998.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "label": "Реверс"
+      }
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "am-can-nickel",
+    "title": "Канадские пять центов с бобром",
+    "country": "Канада",
+    "period": "1946, Георг VI",
+    "material": "Никель",
+    "story": "Бобр напоминает о торговле мехом, сыгравшей большую роль в истории Канады. Его силуэт на скале стал устойчивым знаком пятицентовой монеты.",
+    "facts": [
+      "Рисунок создал Джордж Крюгер Грей.",
+      "Номинал — пять канадских центов."
     ],
     "source": "https://en.wikipedia.org/wiki/Nickel_(Canadian_coin)",
     "images": [
       {
-        "url": "assets/am-can-silver-nickel-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_QUEEN_VICTORIA_1893_SILVER_5_CENT_COIN_a_-_Flickr_-_woody1778a.jpg",
+        "url": "assets/am-can-nickel-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_FIVE_CENTS_1946_-NICKEL_b_-_Flickr_-_woody1778a.jpg",
         "author": "Jerry \"Woody\" from Edmonton, Canada",
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-can-silver-nickel-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_QUEEN_VICTORIA_1893_SILVER_5_CENTS_COIN_b_-_Flickr_-_woody1778a.jpg",
-        "author": "Jerry \"Woody\" from Edmonton, Canada",
+        "url": "assets/am-can-nickel-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CANADA,_FIVE_CENTS_1946_-NICKEL_a_-_Flickr_-_woody1778a.jpg",
+        "author": "The coin design: G.E. Kruger Gray (1880-1943) (initials KG on the coin)\nThis photograph: Jerry \"Woody\" from Edmonton, Canada",
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-penny",
-    "title": "Бронзовый пенни",
-    "country": "Великобритания",
-    "period": "1967",
-    "material": "Бронза",
-    "story": "Большой бронзовый пенни принадлежит миру фунтов, шиллингов и пенсов. Британия на обороте связывала современную монету с античным образом острова.",
+    "id": "budget-h17",
+    "title": "1 шекель",
+    "country": "Израиль",
+    "period": "Тип с 1985",
+    "material": "Сплав",
+    "story": "Лилия и номинал нового шекеля. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "До реформы фунт делился на 240 пенсов.",
-      "Десятичный переход произошёл 15 февраля 1971 года."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Penny_%28British_pre-decimal_coin%29",
+    "source": "https://commons.wikimedia.org/wiki/File:1_Israeli_agora_in_1985_Obverse.jpg",
     "images": [
       {
-        "url": "assets/eu-penny-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_obverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-hunter-coin-17-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Israeli_agora_in_1985_Obverse.jpg",
+        "author": "Adambps1900",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-penny-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_pre-decimal_penny_1967_reverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-hunter-coin-17-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Israeli_agora_in_1985_Reverse.jpg",
+        "author": "Adambps1900",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Реверс"
       }
-    ]
-  },
-  {
-    "id": "jp-500-yen",
-    "title": "500 иен: павловния",
-    "country": "Япония",
-    "period": "Тип с 2021 года",
-    "material": "Многослойный биметаллический сплав",
-    "story": "Павловния украшает монету большого номинала. Два оттенка металла и сложная структура — не только украшение, но и защита от подделок.",
-    "facts": [
-      "Новый биметаллический тип выпущен в 2021 году.",
-      "Предыдущие типы имели другой состав металла."
     ],
-    "source": "https://en.wikipedia.org/wiki/500_yen_coin",
-    "images": [
-      {
-        "url": "assets/jp-500-yen-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:500_yen_bicolor_clad_coin_obverse.jpg",
-        "author": "Heavy Frisker",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Сторона 1"
-      },
-      {
-        "url": "assets/jp-500-yen-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:500_yen_bicolor_clad_coin_reverse.jpg",
-        "author": "Heavy Frisker",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Сторона 2"
-      }
-    ]
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

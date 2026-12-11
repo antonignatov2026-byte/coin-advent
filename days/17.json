@@ -1,95 +1,116 @@
 [
   {
-    "id": "am-walking",
-    "title": "Полдоллара «Шагающая Свобода»",
-    "country": "США",
-    "period": "1916–1947",
-    "material": "Серебро 90%, медь 10%",
-    "story": "Свобода движется к восходящему солнцу, неся ветви лавра и дуба. Композиция Адольфа Вайнмана стала настолько популярной, что позднее её вернули на серебряном инвестиционном орле.",
+    "id": "budget-br25a",
+    "title": "25 сентаво — первая серия",
+    "country": "Бразилия",
+    "period": "1994–1997",
+    "material": "Нержавеющая сталь",
+    "story": "Четверть реала напоминает о первых годах денежной реформы. Один реал делится на сто сентаво.",
     "facts": [
-      "Оборот украшает орлан на скале.",
-      "Этот рисунок использован на American Silver Eagle с 1986 года."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Walking_Liberty_half_dollar",
+    "price": [
+      50,
+      300
+    ],
     "images": [
       {
-        "url": "assets/am-walking-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Walking_Liberty_Half_Dollar_1945D_Obverse.png",
-        "author": "Brandon Grossardt for the image; Adolph A. Weinman for the coin design.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br25a-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.25_1994.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-walking-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Walking_Liberty_Half_Dollar_1945D_Reverse.png",
-        "author": "Brandon Grossardt for the image; Adolph A. Weinman for the coin design.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br25a-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brazil_R$0.25_1994.jpg",
+        "author": "Awmcphee",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-portugal",
-    "title": "Один эскудо",
-    "country": "Португалия",
-    "period": "1993",
-    "material": "Никелевая латунь",
-    "story": "Эскудо сменил реал после установления Португальской республики. Название означает «щит» и связано с геральдической традицией на европейских деньгах.",
+    "id": "budget-h5",
+    "title": "1 копейка",
+    "country": "Российская империя",
+    "period": "1908",
+    "material": "Медь",
+    "story": "Медная копейка эпохи Николая II с двуглавым орлом. Для бюджетной имперской коллекции выбирайте обычный год и читаемый экземпляр со следами обращения.",
     "facts": [
-      "Введён в 1911 году.",
-      "Один эскудо делился на 100 сентаво."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Portuguese_escudo",
+    "source": "https://commons.wikimedia.org/wiki/File:1_kopeika_1908.jpg",
     "images": [
       {
-        "url": "assets/eu-portugal-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo_2.JPG",
-        "author": "Numizmat 675",
+        "url": "assets/budget-hunter-coin-5-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_kopeika_1908.jpg",
+        "author": "Central Bank of Russian Empire, scan by Stanislav Kozlovskiy",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:1_kopeika_1908.jpg",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/budget-hunter-coin-5-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_kopeika_1908.jpg",
+        "author": "Central Bank of Russian Empire, scan by Stanislav Kozlovskiy",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:1_kopeika_1908.jpg",
+        "label": "Реверс"
+      }
+    ],
+    "price": [
+      150,
+      400
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://www.arhivmonet.ru/cennik/nikolaj2.htm",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "budget-h22",
+    "title": "1 марка",
+    "country": "ГДР",
+    "period": "1956",
+    "material": "Сплав",
+    "story": "Номинал и герб ГДР. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
+    "facts": [
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1_Deutsche_Mark_DDR_Bildseite.JPG",
+    "images": [
+      {
+        "url": "assets/budget-hunter-coin-22-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Deutsche_Mark_DDR_Bildseite.JPG",
+        "author": "Matd13",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-portugal-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Portugal_1_escudo.JPG",
-        "author": "Numizmat 675",
+        "url": "assets/budget-hunter-coin-22-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Deutsche_Mark_DDR_Wertseite.JPG",
+        "author": "Matd13",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "label": "Реверс"
       }
-    ]
-  },
-  {
-    "id": "au-penny-1911",
-    "title": "Австралийский пенни Георга V",
-    "country": "Австралия",
-    "period": "1911",
-    "material": "Бронза",
-    "story": "Первая австралийская серия пенни появилась в 1911 году. На одной стороне — монарх, на другой — номинал в венке: ещё не привычный кенгуру.",
-    "facts": [
-      "Один шиллинг равнялся 12 пенсам.",
-      "Кенгуру появился на пенни позднее, в 1938 году."
     ],
-    "source": "https://en.wikipedia.org/wiki/Australian_penny",
-    "images": [
-      {
-        "url": "assets/au-penny-1911-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Specimen_Coin_-_1_Penny,_Australia,_1911_(Obverse).jpg",
-        "author": "Naomi Andrzejeski",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Сторона 1"
-      },
-      {
-        "url": "assets/au-penny-1911-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Specimen_Coin_-_1_Penny,_Australia,_1911.jpg",
-        "author": "Naomi Andrzejeski",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "label": "Сторона 2"
-      }
-    ]
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

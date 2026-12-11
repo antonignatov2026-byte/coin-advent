@@ -1,95 +1,116 @@
 [
   {
-    "id": "am-brazil",
-    "title": "Один реал — 50 лет Всеобщей декларации прав человека",
+    "id": "budget-br-swim",
+    "title": "1 реал — плавание",
     "country": "Бразилия",
-    "period": "1998",
-    "material": "Биметалл: медно-никелевый центр, латунное кольцо",
-    "story": "Памятный реал отметил пятидесятилетие принятия Всеобщей декларации прав человека. Он принадлежит второй серии монет реала, появившейся после денежной стабилизации 1994 года.",
+    "period": "Серия Рио-2016, 2014–2016",
+    "material": "Биметалл",
+    "story": "Оборотная памятная монета посвящена виду спорта из программы Олимпиады в Рио-де-Жанейро. Это обычный биметалл, а не дорогой серебряный коллекционный выпуск.",
     "facts": [
-      "Номинал — один бразильский реал.",
-      "Декларация принята Генеральной Ассамблеей ООН в 1948 году."
+      "Фото представляет тип: для покупки выбирайте обычный выпуск из обращения."
     ],
-    "source": "https://en.wikipedia.org/wiki/Brazilian_real",
+    "price": [
+      150,
+      400
+    ],
     "images": [
       {
-        "url": "assets/am-brazil-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1-real-1998-direitos-humanos-anverso-2.png",
-        "author": "Photograph: User:Avelludo. Design: Central Bank of Brazil.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br-swim-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Swimming).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/am-brazil-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1-real-1998-direitos-humanos-reverso.png",
-        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "url": "assets/budget-br-swim-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Swimming).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "eu-sixpence",
-    "title": "Шестипенсовик",
-    "country": "Великобритания",
-    "period": "1962",
-    "material": "Медно-никелевый сплав",
-    "story": "Шестипенсовик часто сохраняли как талисман на удачу и клали невесте в туфлю. После десятичной реформы он некоторое время оставался в обращении как два с половиной новых пенса.",
+    "id": "budget-h13",
+    "title": "5 пиастров",
+    "country": "Египет",
+    "period": "1973",
+    "material": "Сплав",
+    "story": "Памятная монета Египта. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Половина шиллинга.",
-      "Окончательно изъят из обращения в 1980 году."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://en.wikipedia.org/wiki/Sixpence_%28British_coin%29",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%AE%D9%85%D8%B3_%D9%82%D8%B1%D9%88%D8%B4_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9_1973_%D8%B9%D9%85%D9%84%D8%A9_%D8%AA%D8%B0%D9%83%D8%A7%D8%B1%D9%8A%D8%A9_(%D9%88%D8%AC%D9%87_%D8%A3%D9%85%D8%A7%D9%85%D9%8A).jpg",
     "images": [
       {
-        "url": "assets/eu-sixpence-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_obverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-hunter-coin-13-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:%D8%AE%D9%85%D8%B3_%D9%82%D8%B1%D9%88%D8%B4_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9_1973_%D8%B9%D9%85%D9%84%D8%A9_%D8%AA%D8%B0%D9%83%D8%A7%D8%B1%D9%8A%D8%A9_(%D9%88%D8%AC%D9%87_%D8%A3%D9%85%D8%A7%D9%85%D9%8A).jpg",
+        "author": "Braindot4",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-sixpence-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_sixpence_1962_reverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-hunter-coin-13-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:%D8%AE%D9%85%D8%B3_%D9%82%D8%B1%D9%88%D8%B4_%D9%85%D8%B5%D8%B1%D9%8A%D8%A9_1973_%D8%B9%D9%85%D9%84%D8%A9_%D8%AA%D8%B0%D9%83%D8%A7%D8%B1%D9%8A%D8%A9_(%D9%88%D8%AC%D9%87_%D8%AE%D9%84%D9%81%D9%8A).jpg",
+        "author": "Braindot4",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "world-cma-160964",
-    "title": "Золотая монета Хувишки",
-    "country": "Индия",
-    "period": "около 106–149 н. э.",
-    "material": "Золото",
-    "story": "Кушанские цари выпускали золото на перекрёстке торговых путей. На их монетах соседствовали образы разных религиозных традиций.",
+    "id": "budget-h10",
+    "title": "5 чон",
+    "country": "КНДР",
+    "period": "1974",
+    "material": "Алюминий",
+    "story": "Герб КНДР и номинал. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1999.227."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://clevelandart.org/art/1999.227",
+    "source": "https://commons.wikimedia.org/wiki/File:North_korea-5-chon-1974.jpg",
     "images": [
       {
-        "url": "assets/world-cma-160964-0.jpg",
-        "source": "https://clevelandart.org/art/1999.227",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-10-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:North_korea-5-chon-1974.jpg",
+        "author": "Braginjohn",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/world-cma-160964-1.jpg",
-        "source": "https://clevelandart.org/art/1999.227",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-10-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:North_korea-5-chon-1974_(1).jpg",
+        "author": "Braginjohn",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

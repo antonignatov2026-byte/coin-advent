@@ -1,95 +1,117 @@
 [
   {
-    "id": "am-buffalo",
-    "title": "Пять центов «Бизон»",
-    "country": "США",
-    "period": "1913–1938",
-    "material": "Медь 75%, никель 25%",
-    "story": "Скульптор Джеймс Эрл Фрейзер посвятил монету коренным народам и животному-символу американских равнин. Рельефный портрет и бизон резко отличались от прежней академической символики.",
+    "id": "budget-br-30real",
+    "title": "1 реал — 30 лет реалу",
+    "country": "Бразилия",
+    "period": "2024",
+    "material": "Биметалл",
+    "story": "Тридцатилетие национальной валюты стало поводом для ещё одного памятного рисунка на оборотном реале.",
     "facts": [
-      "Номинал — пять центов.",
-      "В первый год изменили рельеф основания под бизоном."
+      "Ищите обычную монету из обращения; редкие разновидности и Proof не входят в ориентир."
     ],
-    "source": "https://en.wikipedia.org/wiki/Buffalo_nickel",
+    "price": [
+      150,
+      450
+    ],
     "images": [
       {
-        "url": "assets/am-buffalo-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Buffalo_nickel_obverse.png",
-        "author": "LoneEagle33",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "label": "Аверс"
-      },
-      {
-        "url": "assets/am-buffalo-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Buffalo_nickel_reverse.png",
-        "author": "LoneEagle33",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "label": "Реверс"
-      }
-    ]
-  },
-  {
-    "id": "eu-napoleon",
-    "title": "20 франков Наполеона",
-    "country": "Франция",
-    "period": "XI год республики (1802–1803)",
-    "material": "Золото 900-й пробы",
-    "story": "Золотые двадцать франков называют «наполеоном». Первые выпуски относятся к консульству Бонапарта: республиканский календарь ещё действовал, хотя власть уже сосредоточилась в его руках.",
-    "facts": [
-      "Стандартная масса — около 6,45 г.",
-      "Французский золотой стандарт повлиял на Латинский монетный союз."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Napol%C3%A9on_%28coin%29",
-    "images": [
-      {
-        "url": "assets/eu-napoleon-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:An_XI_Obv.JPG",
-        "author": "Luger229 (talk) (Uploads)",
+        "url": "assets/budget-br-30real-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-real-2024-30-anos.png",
+        "author": "Photograph: User:Avelludo. Design: Central Bank of Brazil.",
         "license": "Public domain",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-napoleon-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:An_XI_Rev.JPG",
-        "author": "Luger229 (talk) (Uploads)",
+        "url": "assets/budget-br-30real-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1-real-2024-30-anos.png",
+        "author": "Photograph: User:Avelludo. Design: Central Bank of Brazil.",
         "license": "Public domain",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "world-cma-161219",
-    "title": "Тетрадрахма Деметрия I",
-    "country": "Афганистан, Бактрия",
-    "period": "200–190 до н. э.",
-    "material": "Серебро",
-    "story": "Греческие царства существовали далеко к востоку от Средиземноморья. Эта серебряная монета из Бактрии напоминает о наследии походов Александра.",
+    "id": "budget-h18",
+    "title": "5 дирхамов",
+    "country": "Марокко",
+    "period": "1980",
+    "material": "Сплав",
+    "story": "Портрет Хасана II. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1999.318."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://clevelandart.org/art/1999.318",
+    "source": "https://commons.wikimedia.org/wiki/File:5_MAD,_obverse_(1980).jpg",
     "images": [
       {
-        "url": "assets/world-cma-161219-0.jpg",
-        "source": "https://clevelandart.org/art/1999.318",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-18-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:5_MAD,_obverse_(1980).jpg",
+        "author": "Raf24~commonswiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/world-cma-161219-1.jpg",
-        "source": "https://clevelandart.org/art/1999.318",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-18-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:5_MAD,_reverse_(1980).jpg",
+        "author": "Raf24~commonswiki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "ke-five-shillings",
+    "title": "Пять кенийских шиллингов",
+    "country": "Кения",
+    "period": "Биметаллический тип 1990-х — 2000-х годов",
+    "material": "Биметалл",
+    "story": "Кольцо и сердцевина разных оттенков помогают узнавать монету на ощупь и на глаз. Кенийский шиллинг появился после распада общей восточноафриканской валюты.",
+    "facts": [
+      "Кенийский шиллинг введён в 1966 году.",
+      "Один шиллинг делится на сто центов."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kenyan_shilling",
+    "images": [
+      {
+        "url": "assets/ke-five-shillings-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya05shillingbmobv.jpg",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 1"
+      },
+      {
+        "url": "assets/ke-five-shillings-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kenya05shillingbmrev.jpg",
+        "author": "John Alan Elson",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "label": "Сторона 2"
+      }
+    ],
+    "price": [
+      50,
+      350
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/kenija/5-shillingov_s8/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]

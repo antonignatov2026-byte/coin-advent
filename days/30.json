@@ -1,95 +1,116 @@
 [
   {
-    "id": "am-brazil-centavo",
-    "title": "Один сентаво Бразилии — Педру Алвариш Кабрал",
+    "id": "budget-br-soccer",
+    "title": "1 реал — футбол",
     "country": "Бразилия",
-    "period": "Вторая серия, 1998–2004",
-    "material": "Сталь с медным покрытием",
-    "story": "На самой маленькой монете второй серии реала появился мореплаватель Педру Алвариш Кабрал. Его экспедиция достигла берегов Бразилии в 1500 году; парусник рядом с портретом напоминает об эпохе океанских путешествий.",
+    "period": "Серия Рио-2016, 2014–2016",
+    "material": "Биметалл",
+    "story": "Оборотная памятная монета посвящена виду спорта из программы Олимпиады в Рио-де-Жанейро. Это обычный биметалл, а не дорогой серебряный коллекционный выпуск.",
     "facts": [
-      "Номинал — одна сотая реала.",
-      "Из-за низкой покупательной способности выпуск этого номинала прекратили."
+      "Фото представляет тип: для покупки выбирайте обычный выпуск из обращения."
     ],
-    "source": "https://en.wikipedia.org/wiki/Brazilian_real",
+    "price": [
+      150,
+      400
+    ],
     "images": [
       {
-        "url": "assets/am-brazil-centavo-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1-centavo-real-2003.png",
-        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-        "label": "Аверс (кадрирование общей фотографии)"
-      },
-      {
-        "url": "assets/am-brazil-centavo-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:1-centavo-real-2003.png",
-        "author": "Scan: User:Avelludo. Design: Central Bank of Brazil.",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
-        "label": "Реверс (кадрирование общей фотографии)"
-      }
-    ]
-  },
-  {
-    "id": "eu-threepence",
-    "title": "Двенадцатигранные три пенса",
-    "country": "Великобритания",
-    "period": "1967",
-    "material": "Никелевая латунь",
-    "story": "Угловатый трёхпенсовик было легко узнать на ощупь. Его латунная версия появилась в эпоху Георга VI, а решётка на реверсе выпусков Елизаветы II напоминает о королевской символике.",
-    "facts": [
-      "Монета имеет 12 граней.",
-      "Три старых пенса составляли четверть шиллинга."
-    ],
-    "source": "https://en.wikipedia.org/wiki/Threepence_%28British_coin%29",
-    "images": [
-      {
-        "url": "assets/eu-threepence-0.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_threepence_1967_obverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-br-soccer-0.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Soccer).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Аверс"
       },
       {
-        "url": "assets/eu-threepence-1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:British_threepence_1967_reverse.png",
-        "author": "Scan: Retroplum",
-        "license": "Public domain",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "url": "assets/budget-br-soccer-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:1_Real_(Olympic_Games_Rio_2016_-_Soccer).png",
+        "author": "Rawlan1998",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "label": "Реверс"
       }
-    ]
+    ],
+    "source": "https://www.bcb.gov.br/en/legacy?url=https:%2F%2Fwww.bcb.gov.br%2Fingles%2Fdinheiro%2Fcoin2.asp",
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://monetarus.ru/category/monety/monety-inostrannye_1/brazilija/1-real/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   },
   {
-    "id": "world-cma-160961",
-    "title": "Золотая монета Васудевы I",
-    "country": "Индия",
-    "period": "около 142/145+",
-    "material": "Золото",
-    "story": "Золото кушанского царя Васудевы I показывает, как монетные изображения сохраняли власть и религиозные символы огромного царства.",
+    "id": "budget-h27",
+    "title": "20 лип",
+    "country": "Хорватия",
+    "period": "1995",
+    "material": "Сплав",
+    "story": "Оливковая ветвь. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
     "facts": [
-      "Экземпляр хранится в Художественном музее Кливленда.",
-      "Инвентарный номер: 1999.226."
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
     ],
-    "source": "https://clevelandart.org/art/1999.226",
+    "source": "https://commons.wikimedia.org/wiki/File:1995-Croazia-20-lipa-d.jpg",
     "images": [
       {
-        "url": "assets/world-cma-160961-0.jpg",
-        "source": "https://clevelandart.org/art/1999.226",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Аверс — левая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-27-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1995-Croazia-20-lipa-d.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Аверс"
       },
       {
-        "url": "assets/world-cma-160961-1.jpg",
-        "source": "https://clevelandart.org/art/1999.226",
-        "author": "The Cleveland Museum of Art",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "label": "Реверс — правая часть музейного снимка"
+        "url": "assets/budget-hunter-coin-27-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:1995-Croazia-20-lipa-r.jpg",
+        "author": "Albertomos",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "label": "Реверс"
       }
-    ]
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
+  },
+  {
+    "id": "budget-h15",
+    "title": "100 дирхамов",
+    "country": "Ливия",
+    "period": "Тип Джамахирии",
+    "material": "Медно-никелевый сплав",
+    "story": "Ливийская Джамахирия. Разменная монета позволяет знакомиться с государственной символикой и денежной системой страны без покупки драгоценных металлов.",
+    "facts": [
+      "На фотографии — образец типа. Ищите обычный год без редких разновидностей."
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Libyan_dinar_-_100_dirhams_-_obverse.jpg",
+    "images": [
+      {
+        "url": "assets/budget-hunter-coin-15-0.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Libyan_dinar_-_100_dirhams_-_obverse.jpg",
+        "author": "Waves of Editing",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Аверс"
+      },
+      {
+        "url": "assets/budget-hunter-coin-15-1.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Libyan_dinar_-_100_dirhams_-_reverse.jpg",
+        "author": "Waves of Editing",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "label": "Реверс"
+      }
+    ],
+    "price": [
+      40,
+      300
+    ],
+    "priceChecked": "2026-12-11",
+    "priceEvidence": "Оценочный ориентир для обычного типа из обращения, не проверенная цена конкретного экземпляра. Каталог продавца может включать более дорогие годы и состояния.",
+    "priceSource": "https://moneta1.ru/",
+    "buyHint": "Бюджет: до 500 ₽ за монету без доставки. Ищите обычный год и разновидность, состояние из обращения; без Proof, редких дворов и коллекционной упаковки."
   }
 ]
